@@ -17,8 +17,8 @@ window.HAITI_TRACKER = {
     "subtitle": "Gang activity, Salvadoran and coalition operations, and the public response, day by day.",
     "anchor_date": "2026-10-18",
     "anchor_label": "since the Santo ambush",
-    "end": "2026-11-23",
-    "compiled": "2026-11-23",
+    "end": "2026-11-24",
+    "compiled": "2026-11-24",
     "ranges": [
       {
         "id": "campaign",
@@ -1684,6 +1684,36 @@ window.HAITI_TRACKER = {
       "notes": "Date: 12 Nov per most outlets; Wikipedia (fr) says 13 Nov. Credit conflict: PNH says its officers and the Task Force took the stadium then handed it over; Bukele presents it as a joint Salvadoran operation. Haiti's justice minister said the stadium had been closed 'five years or more' vs 'since February 2024' elsewhere. Movement origin (Tabarre) is inferred. Which gang held the stadium is not named in sources read. The Haitian Times (18 Nov) also says the EDH headquarters was retaken, undated."
     },
     {
+      "id": "2026-11-12-gsf-cite-soleil-raid",
+      "date": "2026-11-12",
+      "date_precision": "day",
+      "category": "military",
+      "actor": "GSF",
+      "title": "GSF dawn raid in Cité Soleil",
+      "summary": "The Gang Suppression Force said it carried out an operation in Cité Soleil early on 12 November: one suspected gang member was killed and two injured, the rest fled carrying the bodies, and firearms, ammunition, Molotov cocktails and marijuana were seized, according to the GSF on X.",
+      "place": "Cité Soleil",
+      "lat": 18.5786,
+      "lon": -72.3353,
+      "location_precision": "commune",
+      "casualties": {
+        "killed": 1,
+        "injured": 2,
+        "note": "1 killed, 2 injured, per the GSF's own post; not independently confirmed."
+      },
+      "movement": null,
+      "sources": [
+        {
+          "title": "GSF: operation in Cité Soleil",
+          "publisher": "X (@GSForceHaiti)",
+          "url": "https://x.com/GSForceHaiti/status/2120986814223716495",
+          "date": "2026-11-12",
+          "type": "x"
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Read from the post itself via api.fxtwitter.com (21:07 UTC 12 Nov, English and Creole). The neighbourhood within Cité Soleil is not named; pin reuses the Boston/Drouillard coordinates already in the data."
+    },
+    {
       "id": "2026-11-13-fanmi-lavalas-withdraws",
       "date": "2026-11-13",
       "date_precision": "day",
@@ -1715,6 +1745,36 @@ window.HAITI_TRACKER = {
       ],
       "confidence": "high",
       "notes": "Venue 'Aristide Foundation headquarters' comes from a HaitiLibre search excerpt (site blocked to fetch); Haitian Times says only 'Tabarre'. Coordinates approximate. Elections are now set for 18 July 2027 (first round) and 4 October 2027."
+    },
+    {
+      "id": "2026-11-15-gsf-carnifice-gros-morne",
+      "date": "2026-11-15",
+      "date_precision": "day",
+      "category": "military",
+      "actor": "GSF",
+      "title": "GSF clears gang strongholds at Carnifice, north of Gros-Morne",
+      "summary": "The GSF said its troops were operating north of Gros-Morne, where gangs had turned a church and a school at Carnifice into strongholds. It said troops cleared and secured the sites and the surrounding area, dismantled barricades and trenches blocking National Road 5, killed five suspected gang members and recovered weapons, according to the GSF on X.",
+      "place": "Carnifice, north of Gros-Morne (Artibonite)",
+      "lat": 19.671,
+      "lon": -72.678,
+      "location_precision": "commune",
+      "casualties": {
+        "killed": 5,
+        "injured": null,
+        "note": "5 suspected gang members killed, per the GSF's own post; not independently confirmed."
+      },
+      "movement": null,
+      "sources": [
+        {
+          "title": "GSF: operations north of Gros-Morne",
+          "publisher": "X (@GSForceHaiti)",
+          "url": "https://x.com/GSForceHaiti/status/2122100516897370254",
+          "date": "2026-11-15",
+          "type": "x"
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Read from the post itself via api.fxtwitter.com (22:52 UTC 15 Nov). Carnifice is not geocoded; the pin is the town of Gros-Morne (approximate, from memory). Radio Maximum (23 Nov) separately reports the GSF in the north-west seizing five assault rifles and killing five fighters, probably the same operation."
     },
     {
       "id": "2026-11-16-pelissier-san-salvador",
@@ -1980,9 +2040,9 @@ window.HAITI_TRACKER = {
       "date": "2026-11-19",
       "date_precision": "day",
       "category": "military",
-      "actor": "PNH, Task Force",
+      "actor": "PNH, FAd'H, Task Force",
       "title": "Martissant: police say 34 gang members killed at a Ti Lapli hideout",
-      "summary": "On Thursday 19 November the PNH and the government's 'Task Force' (which Primicias, citing EFE, identifies as Vectus Global, the private military firm founded by Erik Prince) attacked a refuge of Grand Ravine gang leader Renel 'Ti Lapli' Destina in Martissant, using drones, attack helicopters and armoured vehicles. The PNH said 34 gang members were killed; it reported no losses of its own. Caribbean National Weekly says Salvadoran military personnel supported the operation; Primicias says only that Salvadoran soldiers 'appear' to have taken part. According to Primicias the aim was to open the road from Martissant to Leclerc. The same day the GSF said on X that operations were entering 'a new phase' of more pressure on gang networks and wider control of strategic areas.",
+      "summary": "On Thursday 19 November the PNH, with FAd'H units and the government's 'Task Force' (which Primicias, citing EFE, identifies as Vectus Global, the private military firm founded by Erik Prince), attacked gang positions at the southern entrance of Port-au-Prince, in Martissant 2, 4 and 23 and on the edge of Village de Dieu, including a refuge of Grand Ravine leader Renel 'Ti Lapli' Destina, using drones, attack helicopters and armoured vehicles. The PNH said 34 gang members were killed and reported no losses of its own. PNH leadership told wire services that Salvadoran soldiers did not take part directly in the raid (DR1); AlterPresse reports Salvadoran troops backed the wider push, and Caribbean National Weekly says Salvadoran personnel supported it. The same day the GSF said on X that operations were entering 'a new phase' of more pressure on gang networks and wider control of strategic areas.",
       "place": "Martissant, south Port-au-Prince",
       "lat": 18.529,
       "lon": -72.36,
@@ -2007,10 +2067,24 @@ window.HAITI_TRACKER = {
           "url": "https://www.caribbeannationalweekly.com/posts/at-least-34-killed-in-haiti-police-operation-targeting-gang-stronghold",
           "date": "2026-11-23",
           "type": "article"
+        },
+        {
+          "title": "Security forces sustain southern Port-au-Prince push amid warnings of gang regrouping",
+          "publisher": "DR1",
+          "url": "https://dr1.com/news/2026/11/23/security-forces-sustain-southern-port-au-prince-push-amid-warnings-of-gang-regrouping/",
+          "date": "2026-11-23",
+          "type": "article"
+        },
+        {
+          "title": "Les forces de l'ordre placent la ligne de front dans les fiefs des gangs",
+          "publisher": "Radio Maximum FM",
+          "url": "https://www.radiomaximumfm.com/2026/11/23/les-forces-de-lordre-placent-la-ligne-de-front-dans-les-fiefs-des-gangs/",
+          "date": "2026-11-23",
+          "type": "article"
         }
       ],
-      "confidence": "medium",
-      "notes": "PNH post in Creole: 'Operasyon PNH ak Task Force nan Matisan.' El Salvador is left out of 'actor' because Salvadoran participation is reported only by one outlet and hedged by the other, so no Salvadoran operations zone is drawn; see ops/review-queue.md. The operation was said to be ongoing on 19 Nov. Pin reuses the existing Martissant coordinates."
+      "confidence": "high",
+      "notes": "PNH post in Creole: 'Operasyon PNH ak Task Force nan Matisan.' El Salvador is left out of 'actor' because the PNH says Salvadorans did not take part directly, so no Salvadoran operations zone is drawn. Gangs named by DR1: Grand Ravine, Ti Bwa and 5 Segonn (all Viv Ansanm). Radio Maximum's source says the toll is partial. Pin reuses the existing Martissant coordinates."
     },
     {
       "id": "2026-11-19-assembly-extends-deployment",
@@ -2053,7 +2127,7 @@ window.HAITI_TRACKER = {
       "actor": "El Salvador",
       "operation": false,
       "title": "Three Salvadoran soldiers killed by an explosion in Haiti",
-      "summary": "El Salvador's Armed Forces said on Friday 20 November that an accidental detonation while troops were working with explosive material at a military camp in Haiti had affected four soldiers; two died at first and a third later died in hospital in the Dominican Republic, according to elsalvador.com. The dead are Lt. Cristian Daniel Palacios Santos, Cpl. Emerson Alexander Zepeda Zelada and Cpl. Wilber Manuel Serrano Medina. On 22 November Bukele wrote on X that the two corporals died trying to free a grenade from a drone whose battery was failing, and that the lieutenant died in the same incident (AP). They are the first Salvadoran deaths reported in the deployment. The US Embassy in El Salvador sent condolences.",
+      "summary": "El Salvador's Armed Forces said on Friday 20 November that an accidental detonation while troops were working with explosive material at a military camp in Haiti had affected four soldiers; two died at the scene and a third later died after being evacuated to the Dominican Republic, while the fourth is out of danger (elsalvador.com, UPI). The dead are Lt. Cristian Daniel Palacios Santos, Cpl. Emerson Alexander Zepeda Zelada and Cpl. Wilber Manuel Serrano Medina. Bukele wrote on X that 'an accidental explosion during that mission' took their lives. They are the first Salvadoran deaths reported in the deployment. The US Embassy in El Salvador sent condolences.",
       "place": "Military camp in Haiti (not named)",
       "lat": 18.5425,
       "lon": -72.3386,
@@ -2085,10 +2159,61 @@ window.HAITI_TRACKER = {
           "url": "https://www.bloomberg.com/news/articles/2026-11-20/el-salvador-troops-killed-in-haiti-blast-after-rescue-deployment",
           "date": "2026-11-20",
           "type": "article"
+        },
+        {
+          "title": "El Salvador's Bukele announces $1M fund after 3 soldiers die in Haiti",
+          "publisher": "UPI",
+          "url": "https://www.upi.com/Top_News/World-News/2026/11/23/latam-elsalvador-haiti-soldiers-fund/7321795442497",
+          "date": "2026-11-23",
+          "type": "article"
+        },
+        {
+          "title": "Nayib Bukele: 'Hoy quiero hablarles de tres héroes salvadoreños…'",
+          "publisher": "X (@nayibbukele)",
+          "url": "https://x.com/nayibbukele/status/2124679341732941992",
+          "date": "2026-11-22",
+          "type": "x"
         }
       ],
       "confidence": "high",
-      "notes": "The camp is not named, so the pin is the Port-au-Prince placeholder. Bloomberg is cited from its headline only (paywalled). Sources differ on where Bukele's drone-grenade account happened: elsalvador.com places it 'during tests in El Salvador', the Armed Forces place the accident at a camp in Haiti. See ops/review-queue.md."
+      "notes": "The camp is not named, so the pin is the Port-au-Prince placeholder. Bloomberg is cited from its headline only (paywalled). Correction (24 Nov): AP reported that the corporals died freeing a grenade from a drone. Bukele's own post tells that story as an earlier act of bravery 'durante unas pruebas en El Salvador' and says they died in an accidental explosion in Haiti; this entry follows the post and the Armed Forces."
+    },
+    {
+      "id": "2026-11-20-village-de-dieu-push",
+      "date": "2026-11-20",
+      "date_precision": "day",
+      "category": "military",
+      "actor": "PNH, FAd'H, Task Force",
+      "title": "Police push into Village de Dieu; at least 20 more killed, PNH says",
+      "summary": "The PNH said at least 20 more suspected gang members were killed on Friday 20 November, bringing its two-day toll at the southern entrance of Port-au-Prince to 54, and reported no losses among officers or civilians (DR1). Radio Maximum, citing a well-informed source who spoke to Le Nouvelliste, says the PNH, FAd'H and the Task Force entered Village de Dieu, the 5 Segonn stronghold, with patrols covering about 60% of the neighbourhood, and paused on the third day to let residents leave and fighters surrender. The same source says police have consolidated positions in Bas-Peu-de-Chose, with forward posts at Stade Sylvio Cator and the old EDH premises, and that the front line has moved from rue Monseigneur Guilloux to Boulevard Harry Truman and out to Martissant 23, but 'there is still no decisive victory'. The GSF announced an intensification of operations.",
+      "place": "Village de Dieu, Port-au-Prince",
+      "lat": 18.531,
+      "lon": -72.352,
+      "location_precision": "neighbourhood",
+      "casualties": {
+        "killed": 20,
+        "injured": null,
+        "note": "PNH: at least 20 killed on 20 Nov, 54 over 19-20 Nov (DR1). Radio Maximum's source: the true toll is higher and the count is partial because police cannot reach every site. Police claims, not independently verified."
+      },
+      "movement": null,
+      "sources": [
+        {
+          "title": "Security forces sustain southern Port-au-Prince push amid warnings of gang regrouping",
+          "publisher": "DR1",
+          "url": "https://dr1.com/news/2026/11/23/security-forces-sustain-southern-port-au-prince-push-amid-warnings-of-gang-regrouping/",
+          "date": "2026-11-23",
+          "type": "article"
+        },
+        {
+          "title": "Les forces de l'ordre placent la ligne de front dans les fiefs des gangs",
+          "publisher": "Radio Maximum FM",
+          "url": "https://www.radiomaximumfm.com/2026/11/23/les-forces-de-lordre-placent-la-ligne-de-front-dans-les-fiefs-des-gangs/",
+          "date": "2026-11-23",
+          "type": "article"
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Which day police first entered Village de Dieu is not stated; dated to 20 Nov with the PNH toll. The 20-killed figure comes from DR1 alone. Salvadorans are not named among the forces; Radio Maximum's source says Salvadoran soldiers help 'consolidate certain spaces'. Village de Dieu coordinates reused from data/haiti-before.js."
     },
     {
       "id": "2026-11-21-three-prisons-agreement",
@@ -2097,7 +2222,7 @@ window.HAITI_TRACKER = {
       "category": "politics",
       "actor": "Government of Haiti",
       "title": "Haiti agrees with El Salvador to build three prisons",
-      "summary": "Haitian Justice Minister Patrick Pélissier announced, after an official visit to El Salvador, an agreement with El Salvador to build three new prisons in Haiti, according to The Haitian Times. No site, cost or timetable was reported in the sources read.",
+      "summary": "Haitian Justice Minister Patrick Pélissier announced, after an official visit to El Salvador, an agreement with El Salvador to build three new prisons in Haiti (The Haitian Times); UPI says they are to be modelled on El Salvador's CECOT mega-prison. No site, cost or timetable was reported in the sources read.",
       "place": "Port-au-Prince",
       "lat": null,
       "lon": null,
@@ -2111,10 +2236,50 @@ window.HAITI_TRACKER = {
           "url": "https://haitiantimes.com/2026/11/22/bukele-haiti-savior-or-bogeyman/",
           "date": "2026-11-22",
           "type": "article"
+        },
+        {
+          "title": "El Salvador's Bukele announces $1M fund after 3 soldiers die in Haiti",
+          "publisher": "UPI",
+          "url": "https://www.upi.com/Top_News/World-News/2026/11/23/latam-elsalvador-haiti-soldiers-fund/7321795442497",
+          "date": "2026-11-23",
+          "type": "article"
+        }
+      ],
+      "confidence": "high",
+      "notes": "The Haitian Times cites its own 21 Nov report, which I did not open. elsalvador.com carries a linked headline 'Haití acuerda construir tres cárceles con El Salvador' (headline only, not opened). Date is the Haitian Times report date."
+    },
+    {
+      "id": "2026-11-21-southern-highway-barricades",
+      "date": "2026-11-21",
+      "date_precision": "approx",
+      "category": "military",
+      "actor": "PNH",
+      "title": "Police bring in armour and bulldozers to reopen the southern highway",
+      "summary": "Over the weekend of 21-22 November PNH units used roughly a dozen armoured vehicles and heavy engineering machinery to demolish barricades and reopen the southern highway out of Port-au-Prince, according to DR1. On 19 November the PNH posted video of a former school building near Martissant 23 on National Route 2, used by gangs as a lookout, being brought down with explosives (Radio Maximum). Defence Minister Mario Andrésol said PNH and FAd'H units were patrolling central Gressier and Merger and that operations would intensify to reopen the national roads.",
+      "place": "National Route 2, Martissant (southern exit of Port-au-Prince)",
+      "lat": 18.523,
+      "lon": -72.372,
+      "location_precision": "neighbourhood",
+      "casualties": null,
+      "movement": null,
+      "sources": [
+        {
+          "title": "Security forces sustain southern Port-au-Prince push amid warnings of gang regrouping",
+          "publisher": "DR1",
+          "url": "https://dr1.com/news/2026/11/23/security-forces-sustain-southern-port-au-prince-push-amid-warnings-of-gang-regrouping/",
+          "date": "2026-11-23",
+          "type": "article"
+        },
+        {
+          "title": "Les forces de l'ordre placent la ligne de front dans les fiefs des gangs",
+          "publisher": "Radio Maximum FM",
+          "url": "https://www.radiomaximumfm.com/2026/11/23/les-forces-de-lordre-placent-la-ligne-de-front-dans-les-fiefs-des-gangs/",
+          "date": "2026-11-23",
+          "type": "article"
         }
       ],
       "confidence": "medium",
-      "notes": "The Haitian Times cites its own 21 Nov report, which I did not open. elsalvador.com carries a linked headline 'Haití acuerda construir tres cárceles con El Salvador' (headline only, not opened). Date is the Haitian Times report date."
+      "notes": "The pin is Martissant 23 on Route 2 (approximate, from memory). Andrésol's statement is undated in the source. The building is named by Radio Maximum as the former Institution mixte Mikemma."
     },
     {
       "id": "2026-11-22-bukele-fallen-soldiers-may-leave",
@@ -2123,7 +2288,7 @@ window.HAITI_TRACKER = {
       "category": "politics",
       "actor": "El Salvador",
       "title": "Bukele honours the fallen; any soldier may leave Haiti 'without reprisal'",
-      "summary": "On Sunday night Bukele wrote on X about the 'three Salvadoran heroes' killed in Haiti, describing how they died, and said any soldier who wants to leave Haiti may do so immediately 'without fear of reprisal', since many comrades had volunteered to relieve them (AP). He said the families would receive $200,000 plus a monthly income, according to AP. This is an offer to individual soldiers, not an announced withdrawal or drawdown. The presidency's press office said Bukele had 'strengthened' the operation in Haiti (elsalvador.com).",
+      "summary": "On Sunday evening Bukele posted a long tribute on X to the 'three Salvadoran heroes' killed in Haiti. He said Lt. Palacios Santos had taken charge and saved several lives during an earlier operation 'when some private contractors abandoned their positions', and recalled the two corporals disarming a grenade stuck in a drone during tests in El Salvador. According to AP and UPI, he announced a $1 million fund for the families ($200,000 to each family at once, the rest as monthly support) and said any soldier who wants to leave Haiti may do so immediately 'without fear of reprisal', since many comrades had volunteered to relieve them. This is an offer to individual soldiers, not an announced withdrawal or drawdown. The presidency's press office said Bukele had 'strengthened' the operation in Haiti (elsalvador.com).",
       "place": "San Salvador, El Salvador",
       "lat": null,
       "lon": null,
@@ -2144,10 +2309,50 @@ window.HAITI_TRACKER = {
           "url": "https://elsalvador.com/noticias/nacional/estados-unidos-lamenta-muertes-soldados/1305417/2026",
           "date": "2026-11-23",
           "type": "article"
+        },
+        {
+          "title": "Nayib Bukele: 'Hoy quiero hablarles de tres héroes salvadoreños…'",
+          "publisher": "X (@nayibbukele)",
+          "url": "https://x.com/nayibbukele/status/2124679341732941992",
+          "date": "2026-11-22",
+          "type": "x"
+        },
+        {
+          "title": "El Salvador's Bukele announces $1M fund after 3 soldiers die in Haiti",
+          "publisher": "UPI",
+          "url": "https://www.upi.com/Top_News/World-News/2026/11/23/latam-elsalvador-haiti-soldiers-fund/7321795442497",
+          "date": "2026-11-23",
+          "type": "article"
         }
       ],
       "confidence": "high",
-      "notes": "The X post's URL was not given by either source. AP also reports Bukele saying some contractors allegedly retreated during an operation the lieutenant took charge of. Compensation figures differ: AP says $200,000 plus monthly income; an elsalvador.com headline (not opened) speaks of a $1 million fund for the families."
+      "notes": "Post read via api.fxtwitter.com: 01:40 UTC 23 Nov (19:40 on 22 Nov in El Salvador). The API returns the long post cut off part-way, so the compensation and leave passages were not read in the original; they are from AP and UPI. AP renders the drone story as the cause of death; the post does not."
+    },
+    {
+      "id": "2026-11-23-residents-return-lower-town",
+      "date": "2026-11-23",
+      "date_precision": "approx",
+      "category": "people",
+      "actor": "Civilians",
+      "title": "'Without them we could not come back': residents return to a ruined lower town",
+      "summary": "Franceinfo reported from the lower town of Port-au-Prince that residents had been able to return 'to an apocalyptic setting'. One woman, Marguerite, sitting before the rubble of her house, said 'without them we could not come back' and credited Bukele. Franceinfo describes the intervention as widely welcomed by the population, while Tabarre remains a war zone where clashes continue.",
+      "place": "Lower town (bas de la ville), Port-au-Prince",
+      "lat": 18.5425,
+      "lon": -72.3386,
+      "location_precision": "city",
+      "casualties": null,
+      "movement": null,
+      "sources": [
+        {
+          "title": "REPORTAGE. 'Sans eux, on ne pourrait pas revenir' : en Haïti, l'intervention militaire salvadorienne contre les gangs largement saluée par la population",
+          "publisher": "franceinfo",
+          "url": "https://www.franceinfo.fr/monde/ameriques/reportage-sans-eux-on-ne-pourrait-pas-revenir-en-haiti-l-intervention-militaire-salvadorienne-contre-les-gangs-largement-saluee-par-la-population_8296398.html",
+          "date": "2026-11-23",
+          "type": "article"
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Her words in French: 'C'est très bien ce qu'ils font parce que sans eux, on ne pourrait pas revenir.' The neighbourhood is not named, so this is not counted as a return under security presence for any mapped area. Dated to the report's publication. Territory: the lower town is contested (downtown/centre-ville entry)."
     }
   ],
   "messages": [
@@ -3063,12 +3268,19 @@ window.HAITI_TRACKER = {
       "platform": "x",
       "media": "text",
       "lang": "es",
-      "text": "…tres héroes salvadoreños que perdieron la vida mientras cumplían una misión lejos de nuestra patria… Sabían perfectamente el inmenso riesgo que estaban corriendo… Y lo lograron.",
-      "translation": "…three Salvadoran heroes who lost their lives while carrying out a mission far from our homeland… They knew perfectly well the immense risk they were taking… And they succeeded.",
+      "text": "Hoy quiero hablarles de tres héroes salvadoreños que perdieron la vida mientras cumplían una misión lejos de nuestra patria. Tres miembros de nuestra Fuerza Armada que viajaron a Haití con un propósito: rescatar a cuatro de sus compañeros que habían sido secuestrados por pandillas haitianas. Lamentablemente, una explosión accidental durante esa misión les arrebató la vida.",
+      "translation": "Today I want to tell you about three Salvadoran heroes who lost their lives while carrying out a mission far from our homeland. Three members of our Armed Forces who travelled to Haiti with one purpose: to rescue four of their comrades who had been kidnapped by Haitian gangs. Sadly, an accidental explosion during that mission took their lives.",
       "translation_by": "map editors",
-      "url": "https://elsalvador.com/noticias/nacional/estados-unidos-lamenta-muertes-soldados/1305417/2026",
+      "url": "https://x.com/nayibbukele/status/2124679341732941992",
       "event_id": "2026-11-22-bukele-fallen-soldiers-may-leave",
       "sources": [
+        {
+          "title": "Post by @nayibbukele",
+          "publisher": "X (@nayibbukele)",
+          "url": "https://x.com/nayibbukele/status/2124679341732941992",
+          "date": "2026-11-22",
+          "type": "x"
+        },
         {
           "title": "Estados Unidos lamenta muerte de tres soldados salvadoreños en Haití",
           "publisher": "elsalvador.com",
@@ -3084,8 +3296,8 @@ window.HAITI_TRACKER = {
           "type": "article"
         }
       ],
-      "confidence": "medium",
-      "notes": "Three excerpts as quoted in Spanish by elsalvador.com; the order within the post is assumed. The post itself was not found, so the link is the article. AP's English: 'They were fully aware of the immense risk they were taking, yet they chose to act to protect others. And they succeeded.'"
+      "confidence": "high",
+      "notes": "Opening of a long post (about 4,000 characters), read from the post itself via api.fxtwitter.com; 01:40 UTC 23 Nov, 19:40 on 22 Nov in El Salvador, with one photo. Corrected 24 Nov: the earlier card joined excerpts that, in the post, belong to the corporals' earlier drone test in El Salvador, not to their deaths."
     }
   ],
   "control_areas": [
@@ -3391,6 +3603,28 @@ window.HAITI_TRACKER = {
       "as_of": "2025-04-30",
       "source_url": "https://en.wikipedia.org/wiki/Territory_of_Viv_Ansanm",
       "notes": "Stale: taken over in April 2025 per Wikipedia; no 2026 update found. Included for context only."
+    },
+    {
+      "name": "Village de Dieu",
+      "gang": "5 Segonn (Izo)",
+      "status": "contested",
+      "lat": 18.531,
+      "lon": -72.352,
+      "radius_km": 0.7,
+      "as_of": "2026-11-20",
+      "source_url": "https://www.radiomaximumfm.com/2026/11/23/les-forces-de-lordre-placent-la-ligne-de-front-dans-les-fiefs-des-gangs/",
+      "notes": "Police, FAd'H and the Task Force entered and patrolled about 60% of the neighbourhood, per an anonymous source quoted by Radio Maximum / Le Nouvelliste. No report that the state holds it."
+    },
+    {
+      "name": "Bas-Peu-de-Chose",
+      "gang": "Not named in sources read",
+      "status": "contested",
+      "lat": 18.535,
+      "lon": -72.336,
+      "radius_km": 0.6,
+      "as_of": "2026-11-23",
+      "source_url": "https://www.radiomaximumfm.com/2026/11/23/les-forces-de-lordre-placent-la-ligne-de-front-dans-les-fiefs-des-gangs/",
+      "notes": "One anonymous source (via Radio Maximum / Le Nouvelliste) says police 'conquered and consolidated' positions here. That is a holding claim from a single source, so it stays contested until confirmed (see ops/review-queue.md). Coordinates approximate."
     }
   ]
 };
