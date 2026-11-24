@@ -95,6 +95,7 @@ Say so in your final summary too. Do this even when the report is a single sourc
    Not added: <items you saw but could not verify, and why>.
    ```
 5. Anything that needs a human decision goes to `ops/review-queue.md` as a dated bullet. Examples: a liberation claim with only one source, figures that contradict the existing data, a possible error in an earlier entry, a source you think is fabricated. Add the item to the data at the cautious level (contested, low confidence) unless it is too doubtful to publish at all.
+6. Write the day's snapshot: `node ops/snapshot.js --date YYYY-MM-DD`. Run it after steps 4 and 5 and before committing; it compares your working copy with the last commit and writes `ops/snapshots/YYYY-MM-DD.md`, a one-page digest of what changed (new and updated events, territory, messages, withdrawal watch, new review items). Do not edit the snapshot by hand; fix the data and run it again.
 
 ## 5. Commit and push
 
