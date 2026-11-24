@@ -17,8 +17,8 @@ window.HAITI_TRACKER = {
     "subtitle": "Gang activity, Salvadoran and coalition operations, and the public response, day by day.",
     "anchor_date": "2026-10-18",
     "anchor_label": "since the Santo ambush",
-    "end": "2026-11-18",
-    "compiled": "2026-11-18",
+    "end": "2026-11-23",
+    "compiled": "2026-11-23",
     "ranges": [
       {
         "id": "campaign",
@@ -1974,6 +1974,180 @@ window.HAITI_TRACKER = {
       ],
       "confidence": "medium",
       "notes": "No route or neighbourhood given. Single wire source (AP) for the second-day marches."
+    },
+    {
+      "id": "2026-11-19-martissant-ti-lapli-operation",
+      "date": "2026-11-19",
+      "date_precision": "day",
+      "category": "military",
+      "actor": "PNH, Task Force",
+      "title": "Martissant: police say 34 gang members killed at a Ti Lapli hideout",
+      "summary": "On Thursday 19 November the PNH and the government's 'Task Force' (which Primicias, citing EFE, identifies as Vectus Global, the private military firm founded by Erik Prince) attacked a refuge of Grand Ravine gang leader Renel 'Ti Lapli' Destina in Martissant, using drones, attack helicopters and armoured vehicles. The PNH said 34 gang members were killed; it reported no losses of its own. Caribbean National Weekly says Salvadoran military personnel supported the operation; Primicias says only that Salvadoran soldiers 'appear' to have taken part. According to Primicias the aim was to open the road from Martissant to Leclerc. The same day the GSF said on X that operations were entering 'a new phase' of more pressure on gang networks and wider control of strategic areas.",
+      "place": "Martissant, south Port-au-Prince",
+      "lat": 18.529,
+      "lon": -72.36,
+      "location_precision": "neighbourhood",
+      "casualties": {
+        "killed": 34,
+        "injured": null,
+        "note": "34 'bandits' killed, according to the PNH on social media (reported by EFE/Primicias and Caribbean National Weekly). A police claim, not independently verified; Primicias says the toll could rise. No security-force casualties disclosed."
+      },
+      "movement": null,
+      "sources": [
+        {
+          "title": "Ofensiva contra las pandillas en Haití deja 34 muertos y abre una nueva fase de operaciones",
+          "publisher": "Primicias (EFE)",
+          "url": "https://www.primicias.ec/internacional/operativo-pandillas-haiti-muertos-militares-salvador-empresa-eric-prince-137559/",
+          "date": "2026-11-19",
+          "type": "article"
+        },
+        {
+          "title": "At least 34 killed in Haiti police operation targeting gang stronghold",
+          "publisher": "Caribbean National Weekly",
+          "url": "https://www.caribbeannationalweekly.com/posts/at-least-34-killed-in-haiti-police-operation-targeting-gang-stronghold",
+          "date": "2026-11-23",
+          "type": "article"
+        }
+      ],
+      "confidence": "medium",
+      "notes": "PNH post in Creole: 'Operasyon PNH ak Task Force nan Matisan.' El Salvador is left out of 'actor' because Salvadoran participation is reported only by one outlet and hedged by the other, so no Salvadoran operations zone is drawn; see ops/review-queue.md. The operation was said to be ongoing on 19 Nov. Pin reuses the existing Martissant coordinates."
+    },
+    {
+      "id": "2026-11-19-assembly-extends-deployment",
+      "date": "2026-11-19",
+      "date_precision": "day",
+      "category": "politics",
+      "actor": "El Salvador",
+      "title": "Salvadoran Assembly authorises the Haiti deployment for at least a year",
+      "summary": "El Salvador's Legislative Assembly approved keeping Salvadoran troops in Haiti for 'at least one year', extending the authorisation it passed on 29 September, according to The Haitian Times. The terms were not disclosed; the defence minister said disclosing them could endanger the troops. Al Jazeera, the same day, reported that Salvadoran officials have said they plan to leave once the four missing technicians are found.",
+      "place": "San Salvador, El Salvador",
+      "lat": null,
+      "lon": null,
+      "location_precision": "offmap",
+      "casualties": null,
+      "movement": null,
+      "sources": [
+        {
+          "title": "Is Bukele Haiti's 'savior' or newest bogeyman? | News analysis",
+          "publisher": "The Haitian Times",
+          "url": "https://haitiantimes.com/2026/11/22/bukele-haiti-savior-or-bogeyman/",
+          "date": "2026-11-22",
+          "type": "article"
+        },
+        {
+          "title": "Why are Bukele's Salvadoran troops in Haiti and what have they achieved?",
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/11/19/why-are-bukeles-salvadoran-troops-in-haiti-and-what-have-they-achieved",
+          "date": "2026-11-19",
+          "type": "article"
+        }
+      ],
+      "confidence": "medium",
+      "notes": "The vote is reported in one source read (The Haitian Times); a search summary of Wikipedia says the Assembly voted to keep troops until October 2027, which I did not open. The two Salvadoran positions (a year's authorisation; leave once the technicians are found) are not reconciled in any source."
+    },
+    {
+      "id": "2026-11-20-three-salvadoran-soldiers-killed",
+      "date": "2026-11-20",
+      "date_precision": "day",
+      "category": "military",
+      "actor": "El Salvador",
+      "operation": false,
+      "title": "Three Salvadoran soldiers killed by an explosion in Haiti",
+      "summary": "El Salvador's Armed Forces said on Friday 20 November that an accidental detonation while troops were working with explosive material at a military camp in Haiti had affected four soldiers; two died at first and a third later died in hospital in the Dominican Republic, according to elsalvador.com. The dead are Lt. Cristian Daniel Palacios Santos, Cpl. Emerson Alexander Zepeda Zelada and Cpl. Wilber Manuel Serrano Medina. On 22 November Bukele wrote on X that the two corporals died trying to free a grenade from a drone whose battery was failing, and that the lieutenant died in the same incident (AP). They are the first Salvadoran deaths reported in the deployment. The US Embassy in El Salvador sent condolences.",
+      "place": "Military camp in Haiti (not named)",
+      "lat": 18.5425,
+      "lon": -72.3386,
+      "location_precision": "unknown",
+      "casualties": {
+        "killed": 3,
+        "injured": 1,
+        "note": "Armed Forces: first 2 dead and 2 injured; one injured soldier later died in the Dominican Republic, the other is out of danger (elsalvador.com). AP: 3 died. No gang attack is reported as the cause."
+      },
+      "movement": null,
+      "sources": [
+        {
+          "title": "El Salvador's leader Bukele reveals how 3 Salvadoran soldiers died fighting gangs in Haiti",
+          "publisher": "Associated Press (via KSAT)",
+          "url": "https://www.ksat.com/news/world/2026/11/23/el-salvadors-leader-bukele-reveals-how-3-salvadoran-soldiers-died-fighting-gangs-in-haiti/",
+          "date": "2026-11-23",
+          "type": "article"
+        },
+        {
+          "title": "Estados Unidos lamenta muerte de tres soldados salvadoreños en Haití",
+          "publisher": "elsalvador.com",
+          "url": "https://elsalvador.com/noticias/nacional/estados-unidos-lamenta-muertes-soldados/1305417/2026",
+          "date": "2026-11-23",
+          "type": "article"
+        },
+        {
+          "title": "Salvadoran Troops Killed in Haiti Blast Amid Rescue Mission",
+          "publisher": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-11-20/el-salvador-troops-killed-in-haiti-blast-after-rescue-deployment",
+          "date": "2026-11-20",
+          "type": "article"
+        }
+      ],
+      "confidence": "high",
+      "notes": "The camp is not named, so the pin is the Port-au-Prince placeholder. Bloomberg is cited from its headline only (paywalled). Sources differ on where Bukele's drone-grenade account happened: elsalvador.com places it 'during tests in El Salvador', the Armed Forces place the accident at a camp in Haiti. See ops/review-queue.md."
+    },
+    {
+      "id": "2026-11-21-three-prisons-agreement",
+      "date": "2026-11-21",
+      "date_precision": "day",
+      "category": "politics",
+      "actor": "Government of Haiti",
+      "title": "Haiti agrees with El Salvador to build three prisons",
+      "summary": "Haitian Justice Minister Patrick Pélissier announced, after an official visit to El Salvador, an agreement with El Salvador to build three new prisons in Haiti, according to The Haitian Times. No site, cost or timetable was reported in the sources read.",
+      "place": "Port-au-Prince",
+      "lat": null,
+      "lon": null,
+      "location_precision": "offmap",
+      "casualties": null,
+      "movement": null,
+      "sources": [
+        {
+          "title": "Is Bukele Haiti's 'savior' or newest bogeyman? | News analysis",
+          "publisher": "The Haitian Times",
+          "url": "https://haitiantimes.com/2026/11/22/bukele-haiti-savior-or-bogeyman/",
+          "date": "2026-11-22",
+          "type": "article"
+        }
+      ],
+      "confidence": "medium",
+      "notes": "The Haitian Times cites its own 21 Nov report, which I did not open. elsalvador.com carries a linked headline 'Haití acuerda construir tres cárceles con El Salvador' (headline only, not opened). Date is the Haitian Times report date."
+    },
+    {
+      "id": "2026-11-22-bukele-fallen-soldiers-may-leave",
+      "date": "2026-11-22",
+      "date_precision": "day",
+      "category": "politics",
+      "actor": "El Salvador",
+      "title": "Bukele honours the fallen; any soldier may leave Haiti 'without reprisal'",
+      "summary": "On Sunday night Bukele wrote on X about the 'three Salvadoran heroes' killed in Haiti, describing how they died, and said any soldier who wants to leave Haiti may do so immediately 'without fear of reprisal', since many comrades had volunteered to relieve them (AP). He said the families would receive $200,000 plus a monthly income, according to AP. This is an offer to individual soldiers, not an announced withdrawal or drawdown. The presidency's press office said Bukele had 'strengthened' the operation in Haiti (elsalvador.com).",
+      "place": "San Salvador, El Salvador",
+      "lat": null,
+      "lon": null,
+      "location_precision": "offmap",
+      "casualties": null,
+      "movement": null,
+      "sources": [
+        {
+          "title": "El Salvador's leader Bukele reveals how 3 Salvadoran soldiers died fighting gangs in Haiti",
+          "publisher": "Associated Press (via KSAT)",
+          "url": "https://www.ksat.com/news/world/2026/11/23/el-salvadors-leader-bukele-reveals-how-3-salvadoran-soldiers-died-fighting-gangs-in-haiti/",
+          "date": "2026-11-23",
+          "type": "article"
+        },
+        {
+          "title": "Estados Unidos lamenta muerte de tres soldados salvadoreños en Haití",
+          "publisher": "elsalvador.com",
+          "url": "https://elsalvador.com/noticias/nacional/estados-unidos-lamenta-muertes-soldados/1305417/2026",
+          "date": "2026-11-23",
+          "type": "article"
+        }
+      ],
+      "confidence": "high",
+      "notes": "The X post's URL was not given by either source. AP also reports Bukele saying some contractors allegedly retreated during an operation the lieutenant took charge of. Compensation figures differ: AP says $200,000 plus monthly income; an elsalvador.com headline (not opened) speaks of a $1 million fund for the families."
     }
   ],
   "messages": [
@@ -2879,6 +3053,39 @@ window.HAITI_TRACKER = {
       ],
       "confidence": "high",
       "notes": "Text read from the post itself via fxtwitter API (api.fxtwitter.com), which returns the post's own text; 14:26 UTC 18 Nov, 49-second strike video. The caption names neither Jeff Larose nor Canaan."
+    },
+    {
+      "id": "2026-11-22-bukele-three-heroes",
+      "date": "2026-11-22",
+      "speaker": "Nayib Bukele",
+      "role": "President of El Salvador",
+      "side": "el-salvador",
+      "platform": "x",
+      "media": "text",
+      "lang": "es",
+      "text": "…tres héroes salvadoreños que perdieron la vida mientras cumplían una misión lejos de nuestra patria… Sabían perfectamente el inmenso riesgo que estaban corriendo… Y lo lograron.",
+      "translation": "…three Salvadoran heroes who lost their lives while carrying out a mission far from our homeland… They knew perfectly well the immense risk they were taking… And they succeeded.",
+      "translation_by": "map editors",
+      "url": "https://elsalvador.com/noticias/nacional/estados-unidos-lamenta-muertes-soldados/1305417/2026",
+      "event_id": "2026-11-22-bukele-fallen-soldiers-may-leave",
+      "sources": [
+        {
+          "title": "Estados Unidos lamenta muerte de tres soldados salvadoreños en Haití",
+          "publisher": "elsalvador.com",
+          "url": "https://elsalvador.com/noticias/nacional/estados-unidos-lamenta-muertes-soldados/1305417/2026",
+          "date": "2026-11-23",
+          "type": "article"
+        },
+        {
+          "title": "El Salvador's leader Bukele reveals how 3 Salvadoran soldiers died fighting gangs in Haiti",
+          "publisher": "Associated Press (via KSAT)",
+          "url": "https://www.ksat.com/news/world/2026/11/23/el-salvadors-leader-bukele-reveals-how-3-salvadoran-soldiers-died-fighting-gangs-in-haiti/",
+          "date": "2026-11-23",
+          "type": "article"
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Three excerpts as quoted in Spanish by elsalvador.com; the order within the post is assumed. The post itself was not found, so the link is the article. AP's English: 'They were fully aware of the immense risk they were taking, yet they chose to act to protect others. And they succeeded.'"
     }
   ],
   "control_areas": [
