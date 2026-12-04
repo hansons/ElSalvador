@@ -1,0 +1,1369 @@
+{
+  "events": [
+    {
+      "date_precision": "day",
+      "casualties": {
+        "killed": 7,
+        "injured": 1,
+        "note": "GSF figures, not independently verified: at least 6 killed near the Marassa bridge; 1 killed and 1 wounded in Cité Soleil; no figure for Gros-Morne."
+      },
+      "movement": null,
+      "id": "2026-11-22-gsf-marassa-cite-soleil-gros-morne",
+      "date": "2026-11-22",
+      "category": "military",
+      "actor": "GSF",
+      "title": "GSF reports raids at the Marassa bridge, in Cité Soleil and north of Gros-Morne",
+      "summary": "The Gang Suppression Force said on X that it ran operations at three points on Sunday 22 November. Near the Marassa bridge, which links Tabarre to Croix-des-Bouquets, it said at least six suspected gang members were killed and five rifles seized (elsalvador.com, Africanews). In Cité Soleil it said one gang member was killed and one wounded, and a firearm, a grenade and a mobile phone were seized (EFE). It also reported an operation north of Gros-Morne, in Artibonite. elsalvador.com notes that the GSF statement does not say whether its Salvadoran contingent took part.",
+      "place": "Marassa bridge, Tabarre (also Cité Soleil and north of Gros-Morne)",
+      "lat": 18.5786,
+      "lon": -72.27,
+      "location_precision": "commune",
+      "sources": [
+        {
+          "title": "Fuerza de Supresión de Pandillas lanza operación contra las bandas en tres puntos de Haití",
+          "publisher": "EFE (via Diario El Mundo)",
+          "url": "https://diario.elmundo.sv/el-mundo/fuerza-de-supresion-de-pandillas-lanza-operacion-contra-las-bandas-en-tres-puntos-de-haiti",
+          "date": "2026-11-22",
+          "type": "article"
+        },
+        {
+          "title": "GSF reporta muertos en operativo en Haití",
+          "publisher": "elsalvador.com",
+          "url": "https://www.elsalvador.com/sin-categoria/gsf-muertos-operativo-haiti-militares/1305344/2026/",
+          "date": "2026-11-22",
+          "type": "article"
+        },
+        {
+          "title": "Haiti gang suppression force says it has killed multiple gang members",
+          "publisher": "Africanews",
+          "url": "https://www.africanews.com/2026/11/24/haiti-gang-suppression-force-says-it-has-killed-multiple-gang-members/",
+          "date": "2026-11-24",
+          "type": "article"
+        },
+        {
+          "title": "Bukele reveals circumstances in which 3 Salvadoran soldiers died fighting gangs in Haiti",
+          "publisher": "Associated Press (via La Nación)",
+          "url": "https://www.lanacion.com.ar/usa/bukele-reveals-circumstances-in-which-3-salvadoran-soldiers-died-fighting-gangs-in-haiti-nid23112026/",
+          "date": "2026-11-23",
+          "type": "article"
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Several wire services carry the claims, but every figure comes from the GSF; its own post was not seen. Dated 22 Nov per EFE and AP ('on Sunday'); Africanews's 24 Nov is a publication date. One pin for three places: it reuses the Tabarre coordinates already in the data, since the bridge itself is not geocoded. El Salvador is not in 'actor' because no source says its soldiers took part. No source says ground is held: all three areas stay contested."
+    },
+    {
+      "date_precision": "day",
+      "casualties": null,
+      "movement": null,
+      "id": "2026-11-22-fils-aime-visits-salvadoran-base",
+      "date": "2026-11-22",
+      "category": "politics",
+      "actor": "Government of Haiti",
+      "title": "Fils-Aimé visits the Salvadoran base for the first time",
+      "summary": "According to a communiqué from his office reported by elsalvador.com, Prime Minister Alix Didier Fils-Aimé visited the base of the Salvadoran troops in Port-au-Prince for the first time on Sunday 22 November. He met the general in command, discussed the security strategy and how to keep the ground gained, and expressed solidarity over the three Salvadoran soldiers killed on 20 November.",
+      "place": "Salvadoran base, Port-au-Prince (not named in the source)",
+      "lat": 18.5425,
+      "lon": -72.3386,
+      "location_precision": "unknown",
+      "sources": [
+        {
+          "title": "Primer ministro de Haití visita base de tropas salvadoreñas",
+          "publisher": "elsalvador.com",
+          "url": "https://www.elsalvador.com/?p=1305365",
+          "date": "2026-11-22",
+          "type": "article"
+        }
+      ],
+      "confidence": "medium",
+      "notes": "One source. The communiqué's wording was read only in Spanish translation ('Las pandillas no tendrán tregua'), so no message card. The source does not say which base; the pin is the Port-au-Prince placeholder."
+    },
+    {
+      "date_precision": "day",
+      "casualties": null,
+      "movement": null,
+      "id": "2026-11-24-fils-aime-amnesty-exchange",
+      "date": "2026-11-24",
+      "category": "politics",
+      "actor": "Government of Haiti, Amnesty International",
+      "title": "Fils-Aimé defends the agreement with El Salvador; Amnesty asks him to publish it",
+      "summary": "On 24 November Prime Minister Fils-Aimé wrote on X that the agreement between Haiti and El Salvador 'doit être considéré dans le contexte de l'urgence sécuritaire nationale' and that respect for human rights and transparency must not become 'un prétexte pour ignorer le droit des Haïtiens à être protégés'. Hours later Amnesty International's Americas account replied on X, welcoming that he had answered publicly and urging him to make the bilateral agreement public and to be transparent about security operations, 'y compris l'utilisation de drones'. Amnesty named no specific incident.",
+      "place": "Port-au-Prince (posts on X)",
+      "lat": null,
+      "lon": null,
+      "location_precision": "offmap",
+      "sources": [
+        {
+          "title": "Post by @citoyendidier",
+          "publisher": "X (@citoyendidier)",
+          "url": "https://x.com/citoyendidier/status/2125307647700189202",
+          "date": "2026-11-24",
+          "type": "x"
+        },
+        {
+          "title": "Post by @AmnistiaOnline",
+          "publisher": "X (@AmnistiaOnline)",
+          "url": "https://x.com/AmnistiaOnline/status/2125379872516116525",
+          "date": "2026-11-25",
+          "type": "x"
+        },
+        {
+          "title": "Human Rights Groups Finger-Wag at Haiti for Anti-Gang Deal with El Salvador",
+          "publisher": "Breitbart",
+          "url": "https://www.breitbart.com/latin-america/2026/11/25/human-rights-groups-finger-wag-at-haiti-for-anti-gang-deal-with-el-salvador/",
+          "date": "2026-11-25",
+          "type": "article"
+        },
+        {
+          "title": "Face aux critiques d'Amnesty International, Alix Didier Fils-Aimé justifie la coopération avec le Salvador",
+          "publisher": "Vant Bèf Info",
+          "url": "https://vantbefinfo.com/face-aux-critiques-damnesty-international-alix-didier-fils-aime-justifie-la-cooperation-avec-le-salvador/",
+          "date": "2026-11-25",
+          "type": "article"
+        },
+        {
+          "title": "Amnesty International réclame la publication de l'accord avec le Salvador",
+          "publisher": "Vant Bèf Info",
+          "url": "https://vantbefinfo.com/haiti-securite-amnesty-international-reclame-la-publication-de-laccord-avec-le-salvador/",
+          "date": "2026-11-25",
+          "type": "article"
+        }
+      ],
+      "confidence": "high",
+      "notes": "Both posts were read through the api.fxtwitter.com mirror, not on x.com: the Prime Minister's at 19:16 UTC on 24 Nov, Amnesty's reply at 00:03 UTC on 25 Nov (the evening of 24 Nov in the Americas). The agreement itself is still unpublished."
+    },
+    {
+      "date_precision": "day",
+      "casualties": {
+        "killed": 10,
+        "injured": 7,
+        "note": "10 killed and 7 injured: PNH communiqué citing Casec head Renold Vertus (EFE, Le Nouvelliste). 11 killed and 7 seriously wounded: Casec member Caroline Vulmé Lysias on AlterRadio, provisional (AlterPresse); France 24 also gives 11. An early Le Nouvelliste report had 3 injured."
+      },
+      "movement": null,
+      "id": "2026-11-25-kenscoff-bongard-market-attack",
+      "date": "2026-11-25",
+      "category": "gang",
+      "actor": "Armed group (not named)",
+      "title": "Gunmen attack a market at Bongard, Kenscoff: at least ten dead",
+      "summary": "Early on Wednesday 25 November armed men attacked farmers at an informal market at Bongard, in the commune of Kenscoff. The PNH, citing local official Renold Vertus, said ten people were killed and seven wounded by gunfire and machete (EFE). Caroline Vulmé Lysias, a member of the same local board, told AlterRadio the provisional toll was eleven dead, several of them women, and seven seriously wounded. The PNH said it and the Task Force were searching Bongard and Clemenceau with helicopter support. No group claimed the attack; Kenscoff's deputy mayor told France 24 that every attack in the commune since January 2025 has been by the Viv Ansanm coalition. France 24 says there have been no Salvadoran operations in Kenscoff.",
+      "place": "Bongard market, Kenscoff",
+      "lat": 18.45,
+      "lon": -72.285,
+      "location_precision": "commune",
+      "sources": [
+        {
+          "title": "Ataque armado en Kenscoff deja diez muertos",
+          "publisher": "EFE (via elsalvador.com)",
+          "url": "https://www.elsalvador.com/?p=1305983",
+          "date": "2026-11-26",
+          "type": "article"
+        },
+        {
+          "title": "Kenscoff : dix morts et sept blessés dans une attaque armée à Bongars",
+          "publisher": "Le Nouvelliste",
+          "url": "https://lenouvelliste.com/article/274275/kenscoff-dix-morts-et-sept-blesses-dans-une-attaque-armee-a-bongars",
+          "date": "2026-11-25",
+          "type": "article"
+        },
+        {
+          "title": "Kenscoff : une situation sécuritaire fragile",
+          "publisher": "AlterPresse",
+          "url": "https://www.alterpresse.org/Kenscoff-une-situation-securitaire-fragile",
+          "date": "2026-11-30",
+          "type": "article"
+        },
+        {
+          "title": "Haiti: 'Bukele has given security forces the impetus to launch operations'",
+          "publisher": "France 24 Observers",
+          "url": "https://www.france24.com/en/americas/20261130-haiti-bukele-has-given-security-forces-the-impetus-to-launch-operations",
+          "date": "2026-11-30",
+          "type": "article"
+        }
+      ],
+      "confidence": "high",
+      "notes": "The hour conflicts: about 4 a.m. (PNH) or about 7 a.m. (Lysias). The place is spelled Bongard, Bongars or Bonga. The pin reuses the Kenscoff coordinates already in the data; Bongard itself is not geocoded. Territory: Kenscoff stays contested; a local official told AlterPresse gangs still occupy Nouvelle Touraine and the centre of Bongard. EFE's report also says the PNH and GSF had just announced five forward bases (Kenscoff, Tabarre, Arcahaie, Gressier, Port-au-Prince); that is a plan, not ground held."
+    },
+    {
+      "date_precision": "approx",
+      "casualties": null,
+      "movement": null,
+      "id": "2026-11-25-haiti-says-troops-stay-until-october-2027",
+      "date": "2026-11-25",
+      "category": "politics",
+      "actor": "Government of Haiti",
+      "title": "Haitian government: Salvadoran troops stay until October 2027",
+      "summary": "According to Diario El Mundo, Haitian government communications secretary Lucien Jura told a press conference that Salvadoran troops will keep operating in Haiti until October 2027, citing the cabinet resolution on cooperation with El Salvador and the Salvadoran Legislative Assembly's authorisation. He said operations had intensified at the northern and southern entrances of Port-au-Prince and that gang members can surrender through the national disarmament commission.",
+      "place": "Port-au-Prince",
+      "lat": null,
+      "lon": null,
+      "location_precision": "offmap",
+      "sources": [
+        {
+          "title": "Tropas salvadoreñas permanecerán en Haití hasta octubre de 2027, según gobierno haitiano",
+          "publisher": "Diario El Mundo",
+          "url": "https://diario.elmundo.sv/el-mundo/tropas-salvadorenas-permaneceran-en-haiti-hasta-octubre-de-2027-segun-gobierno-haitiano",
+          "date": "2026-11-25",
+          "type": "article"
+        }
+      ],
+      "confidence": "medium",
+      "notes": "One outlet; Jura's words were read only in Spanish translation, so no message card. The article is dated 25 Nov and does not give the day of the press conference. October 2027 is the end of the current legal authorisation as the Haitian government states it, not an announced withdrawal (see ops/review-queue.md, withdrawal watch)."
+    },
+    {
+      "date_precision": "day",
+      "casualties": null,
+      "movement": null,
+      "id": "2026-11-25-cherizier-jamaica-reports",
+      "date": "2026-11-25",
+      "category": "gang",
+      "actor": "Jimmy Chérizier (reported)",
+      "title": "Reports place Chérizier in Jamaica; police do not find him",
+      "summary": "The Jamaica Observer reported on 25 November that Viv Ansanm leader Jimmy 'Barbecue' Chérizier had been seen at Old Harbour, St Catherine; police searched and did not find him, and asked the public not to spread rumours (Rezo Nòdwès). On 28 November Jamaican Security Minister Horace Chang said the reports were being taken seriously, and Prime Minister Andrew Holness then warned on social media that foreign gang members should not come to Jamaica (Le Nouvelliste, Vant Bèf Info). His whereabouts are unverified.",
+      "place": "Old Harbour, Jamaica (reported)",
+      "lat": null,
+      "lon": null,
+      "location_precision": "offmap",
+      "sources": [
+        {
+          "title": "Jamaïque : la police n'a pas retrouvé Barbecue, le ministre de la Sécurité prend les signalements au sérieux",
+          "publisher": "Rezo Nòdwès",
+          "url": "https://rezonodwes.com/2026/11/jamaique-la-police-na-pas-retrouve-barbecue-le-ministre-de-la-securite-prend-les-signalements-au-serieux/",
+          "date": "2026-11-28",
+          "type": "article"
+        },
+        {
+          "title": "« Ne venez pas en Jamaïque », prévient le PM jamaïcain Andrew Holness sur fond de rumeurs de fuite de Jimmy Chérizier",
+          "publisher": "Le Nouvelliste",
+          "url": "https://lenouvelliste.com/article/274451/ne-venez-pas-en-jamaique-previent-le-pm-jamaicain-andrew-holness-sur-fond-de-rumeurs-de-fuite-de-jimmy-cherizier",
+          "date": "2026-11-30",
+          "type": "article"
+        },
+        {
+          "title": "Jamaïque : Andrew Holness promet de traquer les membres des gangs haïtiens",
+          "publisher": "Vant Bèf Info",
+          "url": "https://vantbefinfo.com/jamaique-andrew-holness-promet-de-traquer-les-membres-des-gangs-haitiens-qui-tenteraient-de-trouver-refuge-sur-son-territoire/",
+          "date": "2026-11-30",
+          "type": "article"
+        }
+      ],
+      "confidence": "medium",
+      "notes": "The official statements are well reported; the sighting is a rumour and is recorded as one. Holness's post is dated 30 Nov by Le Nouvelliste and 29 Nov by Vant Bèf Info. The Jamaica Observer original was not opened. No statement or video from Chérizier himself was found for this period."
+    },
+    {
+      "date_precision": "day",
+      "casualties": null,
+      "movement": null,
+      "id": "2026-11-26-martissant-2b-depot-strike",
+      "date": "2026-11-26",
+      "category": "military",
+      "actor": "PNH, Task Force",
+      "title": "Police and the Task Force reported to hit a weapons depot in Martissant 2B",
+      "summary": "According to France 24 Observers, at about 2 a.m. on 26 November the PNH and the Task Force, which includes the private military company Vectus Global, 'reportedly' struck Viv Ansanm positions in Martissant 2B with explosive drones and destroyed a weapons and ammunition depot. France 24 says Salvadoran troops were reportedly not involved; the same day they patrolled around the Sylvio Cator stadium.",
+      "place": "Martissant 2B, Port-au-Prince",
+      "lat": 18.529,
+      "lon": -72.36,
+      "location_precision": "neighbourhood",
+      "sources": [
+        {
+          "title": "Haiti: 'Bukele has given security forces the impetus to launch operations'",
+          "publisher": "France 24 Observers",
+          "url": "https://www.france24.com/en/americas/20261130-haiti-bukele-has-given-security-forces-the-impetus-to-launch-operations",
+          "date": "2026-11-30",
+          "type": "article"
+        }
+      ],
+      "confidence": "low",
+      "notes": "A single source, and it hedges ('reportedly'). No casualties given. The pin reuses the Martissant coordinates already in the data. Martissant stays contested."
+    },
+    {
+      "date_precision": "day",
+      "casualties": null,
+      "movement": null,
+      "id": "2026-11-29-bukele-ultimatum-to-gangs",
+      "date": "2026-11-29",
+      "category": "politics",
+      "actor": "El Salvador",
+      "title": "Bukele to the gangs: hand back our technicians alive 'and we will leave'",
+      "summary": "On Sunday 29 November Bukele posted a video on X with a message in Haitian Creole calling Haiti's gangs 'yon bann kapon' (a bunch of cowards) who fight only civilians, children and the elderly and are hiding until the Salvadorans leave. He made what he called a proposal: lay down your weapons, leave the gangs, run, hand back the four missing technicians alive, 'epi n ap ale' (and we will leave); otherwise 'what comes next won't be pretty' (Al Jazeera's translation). The four technicians, missing since the Santo ambush of 18 October, have not been found; Al Jazeera says it is unclear whether they are alive.",
+      "place": "San Salvador, El Salvador (post on X)",
+      "lat": null,
+      "lon": null,
+      "location_precision": "offmap",
+      "sources": [
+        {
+          "title": "Post by @nayibbukele",
+          "publisher": "X (@nayibbukele)",
+          "url": "https://x.com/nayibbukele/status/2127053446708691197",
+          "date": "2026-11-29",
+          "type": "x"
+        },
+        {
+          "title": "Bukele threatens Haitian gang members if they do not surrender",
+          "publisher": "Al Jazeera",
+          "url": "https://aljazeera.com/news/2026/11/29/bukele-threatens-haitian-gang-members-if-they-do-not-surrender",
+          "date": "2026-11-29",
+          "type": "article"
+        },
+        {
+          "title": "Bukele califica de cobardes a las pandillas de Haití y les ofrece soltar las armas y huir",
+          "publisher": "EFE (via Listín Diario)",
+          "url": "https://listindiario.com/las-mundiales/haiti/20261129/bukele-califica-cobardes-pandillas-haiti-les-ofrece-soltar-armas-huir_931935.html",
+          "date": "2026-11-29",
+          "type": "article"
+        },
+        {
+          "title": "Bukele Urges Haiti Gangs to Disarm, Hand Over Missing Salvadoran Personnel",
+          "publisher": "Latin Times",
+          "url": "https://www.latintimes.com/bukele-haiti-gangs-disarm-missing-salvadoran-personnel-602021",
+          "date": "2026-11-30",
+          "type": "article"
+        },
+        {
+          "title": "Le président salvadorien Bukele met de nouveau en garde les gangs haïtiens",
+          "publisher": "Le Nouvelliste",
+          "url": "https://lenouvelliste.com/article/274384/le-president-salvadorien-bukele-met-de-nouveau-en-garde-les-gangs-haitiens",
+          "date": "2026-11-29",
+          "type": "article"
+        }
+      ],
+      "confidence": "high",
+      "notes": "This is a conditional offer to leave, the condition he first gave on 29 Oct; it is not a withdrawal or a date (see ops/review-queue.md). The post was read through the api.fxtwitter.com mirror (14:53 UTC). The video was not viewed; press reports say it shows soldiers and armoured vehicles patrolling Port-au-Prince. No gang reply was found."
+    },
+    {
+      "date_precision": "day",
+      "casualties": {
+        "killed": null,
+        "injured": null,
+        "note": "PNH: 'several' killed and others seriously wounded, no number; no police casualties. Juno7: at least 31, unsourced and by its own account unconfirmed. RNDDH director Pierre Espérance: about thirty, 15 on the spot and the rest in hospital. No well-sourced number, so none is entered."
+      },
+      "movement": null,
+      "id": "2026-11-30-grand-ravine-maranatha-raid",
+      "date": "2026-11-30",
+      "category": "military",
+      "actor": "PNH, Task Force",
+      "title": "Police storm Ti Lapli's base at the Maranatha school, Grand-Ravine",
+      "summary": "From about 3 a.m. on Monday 30 November, after moving in late on Sunday, PNH units and the Task Force raided the Maranatha school on Avenue Bolosse in Grand-Ravine, which Le Nouvelliste describes as the headquarters of gang leader Renel 'Ti Lapli' Destina and a place where kidnap victims were held. The PNH said it met heavy resistance, breached a fortified room, killed several gang members and seriously wounded others, with no police casualties, and seized 25 firearms, 22 of them long guns, and nearly 4,500 rounds (The Haitian Times). Prime Minister Fils-Aimé wrote on X that forces had taken control of the 'Blòk Maranata'. Sources disagree on whether Salvadoran soldiers took part.",
+      "place": "Maranatha school, Avenue Bolosse, Grand-Ravine (Martissant)",
+      "lat": 18.529,
+      "lon": -72.36,
+      "location_precision": "neighbourhood",
+      "sources": [
+        {
+          "title": "Haiti Police Seize Cache of Weapons, Kill Bandits in Raid on Gang Stronghold",
+          "publisher": "The Haitian Times",
+          "url": "https://haitiantimes.com/2026/11/30/haiti-police-seize-25-firearms-martissant-grand-ravine-raid/",
+          "date": "2026-11-30",
+          "type": "article"
+        },
+        {
+          "title": "Grand-Ravine : la police frappe le fief de Ti Lapli",
+          "publisher": "Le Nouvelliste",
+          "url": "https://lenouvelliste.com/article/274423/grand-ravine-police-strikes-at-ti-laplis-stronghold",
+          "date": "2026-11-30",
+          "type": "article"
+        },
+        {
+          "title": "Plusieurs membres du gang de Ti Lapli tués et 22 armes saisies lors d'une opération à Gran Ravin",
+          "publisher": "AlterPresse",
+          "url": "https://www.alterpresse.org/Haiti-Plusieurs-membres-du-gang-de-Ti-Lapli-tues-et-22-armes-saisies-lors-d-une-operation-a-Gran-Ravin",
+          "date": "2026-11-30",
+          "type": "article"
+        },
+        {
+          "title": "Maranatha : armes saisies par la PNH à Grand-Ravine",
+          "publisher": "Juno7",
+          "url": "https://www.juno7.ht/maranatha-49-armes-saisies-pnh-grand-ravine/",
+          "date": "2026-11-30",
+          "type": "article"
+        },
+        {
+          "title": "Haiti's security forces raid notorious gang stronghold",
+          "publisher": "BBC (via The Star, Kenya)",
+          "url": "https://www.the-star.co.ke/news/world/2026-12-01-haitis-security-forces-raid-notorious-gang-stronghold",
+          "date": "2026-12-01",
+          "type": "article"
+        },
+        {
+          "title": "Post by @citoyendidier",
+          "publisher": "X (@citoyendidier)",
+          "url": "https://x.com/citoyendidier/status/2127376865450926588",
+          "date": "2026-11-30",
+          "type": "x"
+        }
+      ],
+      "confidence": "high",
+      "notes": "High for the raid and the seizure; low for any toll. Salvadoran part: the PNH's notes and Juno7 name only the police and the Task Force; the BBC says it is unclear; the Prime Minister's post lists 'militè Salvadoryen yo' among the forces hunting gangs across the country, not in this raid; a HaitiLibre headline (page not opened) names them. El Salvador is therefore left out of 'actor' and no operations zone is drawn. Weapons: 22 long guns (PNH via AlterPresse) or 25 firearms including 22 long guns (The Haitian Times). Territory: the Prime Minister says control was taken, but no source reports a post or forces staying, so Martissant stays contested (see ops/review-queue.md). The pin reuses the Martissant coordinates; Grand-Ravine is not separately geocoded. Le Nouvelliste was paywalled after its opening."
+    },
+    {
+      "date_precision": "day",
+      "casualties": null,
+      "movement": null,
+      "id": "2026-11-30-96-soldiers-relieved",
+      "date": "2026-11-30",
+      "category": "military",
+      "actor": "El Salvador",
+      "operation": false,
+      "title": "Bukele: 96 soldiers chose to go home and 96 volunteers replaced them",
+      "summary": "Bukele said on X on 30 November that every Salvadoran soldier in Haiti had been told again that the mission is voluntary and that returning would bring no sanction. Of the 2,500 deployed, he said, 96 chose to return and are already in El Salvador; 5,119 soldiers volunteered for their places, and the 96 chosen 'ya están en Haití junto a sus compañeros'. AP reports that presidency footage shows the replacements arriving at night. By his account the strength of the force is unchanged.",
+      "place": "El Salvador and Haiti (announcement on X)",
+      "lat": null,
+      "lon": null,
+      "location_precision": "offmap",
+      "sources": [
+        {
+          "title": "Post by @nayibbukele",
+          "publisher": "X (@nayibbukele)",
+          "url": "https://x.com/nayibbukele/status/2127509378894844008",
+          "date": "2026-11-30",
+          "type": "x"
+        },
+        {
+          "title": "Gobierno salvadoreño releva a 96 militares de la misión en Haití",
+          "publisher": "Diario El Mundo",
+          "url": "https://diario.elmundo.sv/nacionales/gobierno-salvadoreno-releva-a-96-militares-de-la-mision-en-haiti",
+          "date": "2026-11-30",
+          "type": "article"
+        },
+        {
+          "title": "Bukele: militares que regresaron de Haití no serán sancionados",
+          "publisher": "elsalvador.com",
+          "url": "https://www.elsalvador.com/noticias/nacional/haiti-militares-bukele-sancion/1306527/2026/",
+          "date": "2026-11-30",
+          "type": "article"
+        },
+        {
+          "title": "Nearly 100 Salvadoran troops have chosen to return home from Haiti",
+          "publisher": "Associated Press (via Africanews)",
+          "url": "https://www.africanews.com/2026/12/01/nearly-100-salvadoran-troops-have-chosen-to-return-home-from-haiti/",
+          "date": "2026-12-01",
+          "type": "article"
+        }
+      ],
+      "confidence": "high",
+      "notes": "High that it was announced; every figure is Bukele's own and none is independently counted. It follows his 22 Nov promise (event 2026-11-22-bukele-fallen-soldiers-may-leave). A one-for-one relief, not a drawdown (see ops/review-queue.md). The dates of the flights are not given. Troop total: 2,500 per Bukele, AP and AFP; 'more than 2,000' per EFE."
+    },
+    {
+      "date_precision": "day",
+      "casualties": null,
+      "movement": null,
+      "id": "2026-12-01-iom-1-5-million-displaced",
+      "date": "2026-12-01",
+      "category": "humanitarian",
+      "actor": "UN (IOM)",
+      "title": "IOM: about 1.5 million people displaced inside Haiti, the most it has recorded",
+      "summary": "IOM's Grégoire Goodstein told reporters in Geneva on 1 December that about 1.5 million people are displaced inside Haiti, the highest figure the agency has recorded there, and that more than 283,000 Haitians were forcibly returned to the country in 2026 (UN News). Separately, AlterPresse reported IOM figures that violence between 16 and 25 November in Martissant, Cité de l'Éternel and Village de Dieu, where security forces have been operating, displaced more than 2,000 people, about three quarters of them to host families.",
+      "place": "Geneva (IOM briefing on Haiti)",
+      "lat": null,
+      "lon": null,
+      "location_precision": "offmap",
+      "sources": [
+        {
+          "title": "Haiti: displacement reaches record 1.5 million, IOM says",
+          "publisher": "UN News",
+          "url": "https://news.un.org/en/story/2026/12/1168907",
+          "date": "2026-12-01",
+          "type": "report"
+        },
+        {
+          "title": "Plus de 283 mille Haïtiens expulsés depuis janvier 2026, selon l'OIM",
+          "publisher": "AlterPresse",
+          "url": "https://www.alterpresse.org/Haiti-Plus-de-283-mille-Haitiens-expulses-depuis-janvier-2026-selon-l-Oim",
+          "date": "2026-12-01",
+          "type": "article"
+        }
+      ],
+      "confidence": "high",
+      "notes": "The 2,000 displaced from Martissant and Village de Dieu is IOM's figure as carried by AlterPresse on 30 Nov; IOM's own report could not be opened and that AlterPresse article's address was not kept, so the figure rests on the researcher's reading. No IOM figure yet for the Carrefour fighting of 2 to 4 Dec. The UN News headline here is a description, not the page's exact title."
+    },
+    {
+      "date_precision": "day",
+      "casualties": null,
+      "movement": null,
+      "id": "2026-12-01-electoral-calendar-revised",
+      "date": "2026-12-01",
+      "category": "politics",
+      "actor": "Government of Haiti (CEP)",
+      "title": "Electoral council extends candidate filing; first round stays 18 July 2027",
+      "summary": "On the evening of 1 December Haiti's Provisional Electoral Council revised its calendar: candidates for president and parliament have until 10 December to file their papers, and the first round remains set for 18 July 2027, according to Le Nouvelliste. It said 27 of 33 presidential candidates had filed.",
+      "place": "Port-au-Prince",
+      "lat": null,
+      "lon": null,
+      "location_precision": "offmap",
+      "sources": [
+        {
+          "title": "Le CEP modifie le calendrier électoral",
+          "publisher": "Le Nouvelliste",
+          "url": "https://lenouvelliste.com/article/274480/le-cep-modifie-le-calendrier-electoral",
+          "date": "2026-12-01",
+          "type": "article"
+        },
+        {
+          "title": "Haiti extends candidate registration deadline",
+          "publisher": "The Haitian Times",
+          "url": "https://haitiantimes.com/2026/12/02/haiti-extends-candidate-registration-deadline-elections/",
+          "date": "2026-12-02",
+          "type": "article"
+        }
+      ],
+      "confidence": "medium",
+      "notes": "The Haitian Times piece was seen as a feed summary only; its title here is a description. Recorded because Haitian officials have tied how long the Salvadorans stay to the electoral period (Justice Minister Pélissier, 16 Nov)."
+    },
+    {
+      "date_precision": "day",
+      "casualties": {
+        "killed": null,
+        "injured": null,
+        "note": "No figures from either government. Reuters: Bukele 'did not say how many people, if any, were killed'. Rezo Nòdwès reports arrests in hospitals of people suspected of gang ties, number unclear."
+      },
+      "movement": {
+        "from_place": "Port of Port-au-Prince (Autorité portuaire nationale)",
+        "from": [
+          18.554,
+          -72.349
+        ],
+        "to_place": "Base Amiral Killick, Bizoton",
+        "to": [
+          18.533,
+          -72.386
+        ]
+      },
+      "id": "2026-12-02-carrefour-sea-landing-killick-base",
+      "date": "2026-12-02",
+      "category": "military",
+      "actor": "El Salvador, PNH, Haitian Coast Guard, Task Force",
+      "title": "Salvadoran troops land by sea at Carrefour: Coast Guard base and a power plant",
+      "summary": "On Wednesday 2 December the PNH said it had carried Salvadoran soldiers by sea from the port of Port-au-Prince to the Amiral Killick coast guard base at Bizoton, in gang-held Carrefour, where its coast guard was coordinating their installation. On 3 December Bukele wrote on X that the PNH, the Task Force, the Coast Guard and Salvadoran forces had made 'yon asò pa lanmè' (an assault by sea) to take and secure the power plant and the Coast Guard headquarters in Carrefour, that 'the enemy opened fire on us, but we neutralized all threats', and 'Nou fèk kòmanse…' (we're just getting started). Reuters, which verified only the location of his video, says the base can be reached only by sea and was 'the last remaining enclave of state authority in Carrefour': it was reinforced, not recaptured. No source independently confirms that forces hold the power plant. That morning gangs burned the Oméga police station and the Saint-Charles sub-station; the PNH said no officer had been posted at the station for more than three years. Neither government gave casualty figures.",
+      "place": "Base Amiral Killick (Coast Guard headquarters), Bizoton, Carrefour",
+      "lat": 18.533,
+      "lon": -72.386,
+      "location_precision": "landmark",
+      "sources": [
+        {
+          "title": "Sécurité : la PNH assure le transport des troupes salvadoriennes vers la base Amiral Killick à Carrefour",
+          "publisher": "Le Nouvelliste",
+          "url": "https://lenouvelliste.com/article/274490/securite-la-pnh-assure-le-transport-des-troupes-salvadoriennes-vers-la-base-amiral-killick-a-carrefour",
+          "date": "2026-12-02",
+          "type": "article"
+        },
+        {
+          "title": "Carrefour : des soldats salvadoriens installés à la base Amiral Killick",
+          "publisher": "Juno7",
+          "url": "https://www.juno7.ht/carrefour-soldats-salvadoriens-base-amiral-killick/",
+          "date": "2026-12-02",
+          "type": "article"
+        },
+        {
+          "title": "Haiti and El Salvador forces secure base near Port-au-Prince in win against gangs",
+          "publisher": "Reuters (via Yahoo News)",
+          "url": "https://www.yahoo.com/news/articles/salvadoran-troops-haiti-secure-strategic-201725114.html",
+          "date": "2026-12-03",
+          "type": "article"
+        },
+        {
+          "title": "Forces snatch critical territory back from Haitian gangs as many celebrate",
+          "publisher": "Associated Press (via WSLS)",
+          "url": "https://www.wsls.com/news/world/2026/12/03/forces-snatch-critical-territory-back-from-haitian-gangs-as-many-celebrate/",
+          "date": "2026-12-03",
+          "type": "article"
+        },
+        {
+          "title": "Haiti deploys Salvadoran soldiers in push to retake gang-controlled territory",
+          "publisher": "France 24 (with AFP)",
+          "url": "https://www.france24.com/en/americas/20261203-haiti-deploys-salvadoran-soldiers-in-push-to-retake-gang-controlled-territory",
+          "date": "2026-12-03",
+          "type": "article"
+        },
+        {
+          "title": "La Police nationale d'Haïti déplore l'incendie criminel du commissariat de police de Carrefour",
+          "publisher": "AlterPresse",
+          "url": "https://www.alterpresse.org/La-Police-nationale-d-Haiti-deplore-l-incendie-criminel-du-commissariat-de-police-de-Carrefour",
+          "date": "2026-12-02",
+          "type": "article"
+        },
+        {
+          "title": "Nayib Bukele annonce la prise de contrôle de la centrale électrique et de la garde côtière à Carrefour",
+          "publisher": "Le Nouvelliste",
+          "url": "https://lenouvelliste.com/article/274530/nayib-bukele-annonce-la-prise-de-controle-de-la-centrale-electrique-et-de-la-garde-cotiere-a-carrefour",
+          "date": "2026-12-03",
+          "type": "article"
+        },
+        {
+          "title": "Salvadoran troops in Haiti seize critical infrastructure from gangs",
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/4/salvadoran-troops-in-haiti-seize-critical-infrastructure-from-gangs",
+          "date": "2026-12-04",
+          "type": "article"
+        },
+        {
+          "title": "Post by @nayibbukele",
+          "publisher": "X (@nayibbukele)",
+          "url": "https://x.com/nayibbukele/status/2128474655497371762",
+          "date": "2026-12-03",
+          "type": "x"
+        },
+        {
+          "title": "Post by @nayibbukele",
+          "publisher": "X (@nayibbukele)",
+          "url": "https://x.com/nayibbukele/status/2128606310879162774",
+          "date": "2026-12-03",
+          "type": "x"
+        },
+        {
+          "title": "Post by @citoyendidier",
+          "publisher": "X (@citoyendidier)",
+          "url": "https://x.com/citoyendidier/status/2128194852626092535",
+          "date": "2026-12-02",
+          "type": "x"
+        }
+      ],
+      "confidence": "high",
+      "notes": "High that Salvadoran troops were moved by sea to the base on 2 Dec (PNH communiqué plus Reuters, AP and AFP); the power plant and 'all threats neutralized' are Bukele's claims. Date: his 3 Dec post opens 'Yè a' (yesterday) and the PNH communiqué is dated Wednesday; outlets that say 3 Dec mistranslate it as 'today'. Which plant: no wire names it. Our reading, not in any source: it is probably the EDH site at Thorland, which Haitian outlets reported seized by armed men in late May 2026. Vectus Global: AP lists it as a participant; Bukele's post says only 'Task Force la'. Al Jazeera's 'retook' the base contradicts Reuters and the PNH and is not followed. Territory: Carrefour moves from gang-held to contested; no liberated outline, because the base was never lost and nobody independent reports the plant held (see ops/review-queue.md). Coordinates of the base and the port are approximate, not geocoded; the line shows the sea crossing only roughly. Gang-held Carrefour: 'more than two years' (Reuters, AP), 'three years' (AFP)."
+    },
+    {
+      "date_precision": "day",
+      "casualties": {
+        "killed": null,
+        "injured": null,
+        "note": "No toll available, per AlterPresse's source."
+      },
+      "movement": null,
+      "id": "2026-12-02-thor-boats-helicopter-strike-report",
+      "date": "2026-12-02",
+      "category": "military",
+      "actor": "El Salvador (reported)",
+      "operation": false,
+      "title": "Unconfirmed: Salvadoran helicopters said to destroy two boats off Thor",
+      "summary": "AlterPresse reports, from one unnamed 'source bien informée', that on the evening of 2 December two boats carrying armed men towards Thor, on the Carrefour shore, 'auraient' been struck and destroyed by Salvadoran helicopters. There is no official confirmation, nothing on who was aboard, and no toll: 'Aucun bilan de ces frappes n'était encore disponible'.",
+      "place": "Off Thor, Carrefour",
+      "lat": 18.534,
+      "lon": -72.409,
+      "location_precision": "commune",
+      "sources": [
+        {
+          "title": "Des hélicoptères salvadoriens frappent deux embarcations transportant des hommes armés près de Thor",
+          "publisher": "AlterPresse",
+          "url": "https://www.alterpresse.org/Haiti-Securite-Des-helicopteres-salvadoriens-frappent-deux-embarcations-transportant-des-hommes-armes-pres-de-Thor",
+          "date": "2026-12-02",
+          "type": "article"
+        }
+      ],
+      "confidence": "low",
+      "notes": "One anonymous source, in the conditional. Recorded so it is not lost, and so that any later account of who was in the boats has somewhere to go. 'operation' is set to false so the map does not draw an operations zone on an unconfirmed report. The pin reuses the Carrefour coordinates."
+    },
+    {
+      "date_precision": "day",
+      "casualties": {
+        "killed": null,
+        "injured": null,
+        "note": "None; she said they were not beaten."
+      },
+      "movement": null,
+      "id": "2026-12-02-rai-crew-held-carrefour",
+      "date": "2026-12-02",
+      "category": "gang",
+      "actor": "Armed group in Carrefour (not named)",
+      "title": "Italian RAI crew held overnight by gunmen in Carrefour, released at dawn",
+      "summary": "RAI Tg1 correspondent Stefania Battistini, cameraman Badreddine Naceur and two Haitian journalists went to Carrefour on Wednesday 2 December to cover the offensive. By her account on Tg1, relayed by Il Post, armed men stopped them near barricades, took their phones and passports and held them under guard overnight, fearing they were special forces or police, then released them unharmed at dawn on 3 December: «hanno creduto che fossimo davvero soltanto giornalisti».",
+      "place": "Carrefour",
+      "lat": 18.534,
+      "lon": -72.409,
+      "location_precision": "commune",
+      "sources": [
+        {
+          "title": "Stefania Battistini è stata trattenuta per una notte da una gang ad Haiti",
+          "publisher": "Il Post",
+          "url": "https://www.ilpost.it/2026/12/03/stefania-battistini-gang-haiti/",
+          "date": "2026-12-03",
+          "type": "article"
+        },
+        {
+          "title": "Battistini trattenuta ad Haiti",
+          "publisher": "Sbircia la Notizia",
+          "url": "https://www.sbircialanotizia.it/articoli/2026/12/04/battistini-haiti-wwxkm/",
+          "date": "2026-12-04",
+          "type": "article"
+        }
+      ],
+      "confidence": "medium",
+      "notes": "A first-person account on national television, relayed by Italian outlets; no Haitian or wire report of it was found. Which gang is not stated; the area is Ti Bwa territory (Krisla) in the existing data. Article titles here are descriptions. Exact spot not given; the pin reuses the Carrefour coordinates."
+    },
+    {
+      "date_precision": "day",
+      "casualties": null,
+      "movement": null,
+      "id": "2026-12-02-fadh-national-penitentiary",
+      "date": "2026-12-02",
+      "category": "military",
+      "actor": "FAd'H",
+      "title": "Haitian army says it has taken back the National Penitentiary",
+      "summary": "The Haitian army said on social media on 3 December that it carried out an operation on Wednesday 2 December to recover the National Penitentiary in central Port-au-Prince, that its forces are on the ground 'pour poursuivre le travail de consolidation', and that a forward post will be set up inside (EFE, Rezo Nòdwès). Vant Bèf Info reports that soldiers 'maintiennent leur présence sur le site'. The prison has been out of state hands since the mass escape of 2 March 2024. No source says Salvadoran forces took part.",
+      "place": "National Penitentiary, central Port-au-Prince",
+      "lat": 18.5445,
+      "lon": -72.3405,
+      "location_precision": "landmark",
+      "sources": [
+        {
+          "title": "Las Fuerzas Armadas de Haití recuperan el control de la principal cárcel de Puerto Príncipe",
+          "publisher": "EFE (via Infobae)",
+          "url": "https://www.infobae.com/america/agencias/2026/12/03/las-fuerzas-armadas-de-haiti-recuperan-el-control-de-principal-carcel-de-puerto-principe/",
+          "date": "2026-12-03",
+          "type": "article"
+        },
+        {
+          "title": "Haïti : les autorités investissent le Pénitencier national à l'abandon",
+          "publisher": "Le Nouvelliste",
+          "url": "https://lenouvelliste.com/article/274545/haiti-les-autorites-investissent-le-penitencier-national-a-labandon",
+          "date": "2026-12-03",
+          "type": "article"
+        },
+        {
+          "title": "Les Forces armées d'Haïti prennent le contrôle du Pénitencier national",
+          "publisher": "AlterPresse",
+          "url": "https://www.alterpresse.org/Les-Forces-armees-d-Haiti-prennent-le-controle-du-Penitencier-national",
+          "date": "2026-12-03",
+          "type": "article"
+        },
+        {
+          "title": "Les Forces armées d'Haïti reprennent le contrôle du Pénitencier national, 21 mois après sa chute",
+          "publisher": "Vant Bèf Info",
+          "url": "https://vantbefinfo.com/les-forces-armees-dhaiti-reprennent-le-controle-du-penitencier-national-21-mois-apres-sa-chute/",
+          "date": "2026-12-03",
+          "type": "article"
+        },
+        {
+          "title": "Haiti and El Salvador forces secure base near Port-au-Prince in win against gangs",
+          "publisher": "Reuters (via Yahoo News)",
+          "url": "https://www.yahoo.com/news/articles/salvadoran-troops-haiti-secure-strategic-201725114.html",
+          "date": "2026-12-03",
+          "type": "article"
+        }
+      ],
+      "confidence": "medium",
+      "notes": "The army's own statement, relayed by several outlets; its post was not seen and the outlets largely repeat it. Territory: entered as contested, not retaken, until a report independent of the army describes the site held (see ops/review-queue.md). Coordinates approximate, not geocoded."
+    },
+    {
+      "date_precision": "day",
+      "casualties": {
+        "killed": 1,
+        "injured": 1,
+        "note": "1 gang member killed and 1 GSF soldier injured, per the GSF; about 40 people detained. Not independently verified."
+      },
+      "movement": null,
+      "id": "2026-12-02-gsf-sarthe-operation",
+      "date": "2026-12-02",
+      "category": "military",
+      "actor": "GSF",
+      "title": "GSF operation at Sarthe, north of the airport: about 40 people detained",
+      "summary": "The Gang Suppression Force said it carried out a targeted operation early on 2 December in Sarthe, north of Toussaint Louverture International Airport: one gang member was killed, two firearms were seized and 40 people suspected of gang involvement were apprehended, with a minor handed to Haitian authorities; one GSF soldier was injured (GSF statement as carried by Le Nouvelliste and AP). No source mentions Salvadoran soldiers.",
+      "place": "Sarthe, north of Toussaint Louverture International Airport",
+      "lat": 18.6,
+      "lon": -72.305,
+      "location_precision": "neighbourhood",
+      "sources": [
+        {
+          "title": "Post by @GSForceHaiti",
+          "publisher": "X (@GSForceHaiti)",
+          "url": "https://x.com/GSForceHaiti/status/2128276090095333430",
+          "date": "2026-12-02",
+          "type": "x"
+        },
+        {
+          "title": "Opération de la FRG à Sarthe : un mort, deux fusils saisis et environ 40 individus interpellés",
+          "publisher": "Le Nouvelliste",
+          "url": "https://lenouvelliste.com/article/274519/operation-de-la-frg-a-sarthe-un-mort-deux-fusils-saisis-et-environ-40-individus-interpelles",
+          "date": "2026-12-02",
+          "type": "article"
+        },
+        {
+          "title": "Forces snatch critical territory back from Haitian gangs as many celebrate",
+          "publisher": "Associated Press (via WSLS)",
+          "url": "https://www.wsls.com/news/world/2026/12/03/forces-snatch-critical-territory-back-from-haitian-gangs-as-many-celebrate/",
+          "date": "2026-12-03",
+          "type": "article"
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Every figure traces to the GSF. Its post was seen only as a truncated search result, not opened. Who the 40 are and what became of them is not reported. Coordinates approximate, not geocoded. On 1 Dec the GSF commander inspected a base under construction at Sarthe (Le Nouvelliste); no holding claim."
+    },
+    {
+      "date_precision": "day",
+      "casualties": null,
+      "movement": null,
+      "id": "2026-12-02-general-hospital-partly-reopens",
+      "date": "2026-12-02",
+      "category": "humanitarian",
+      "actor": "Government of Haiti",
+      "title": "The General Hospital partly reopens after more than two years",
+      "summary": "Haiti's State University Hospital (the General Hospital), closed since gang attacks in early 2024, began a partial reopening on 2 December with Prime Minister Fils-Aimé present under heavy police guard (AFP). Consultations resumed at the neighbouring Military Hospital site rather than the wrecked main building, and the PNH set up a first security perimeter (The Haitian Times, AlterPresse). Journalists had toured the looted, fire-damaged hospital on 23 November (Miami Herald, as relayed by elsalvador.com). A doctor told The Haitian Times: 'Gangs have a history of returning.'",
+      "place": "Hôpital de l'Université d'État d'Haïti (General Hospital), central Port-au-Prince",
+      "lat": 18.5405,
+      "lon": -72.3395,
+      "location_precision": "landmark",
+      "sources": [
+        {
+          "title": "Haiti's largest hospital reopens after nearly three years of gang-imposed shutdown",
+          "publisher": "The Haitian Times",
+          "url": "https://haitiantimes.com/2026/12/02/haitis-largest-hospital-reopens-after-nearly-three-years-of-gang-imposed-shutdown/",
+          "date": "2026-12-02",
+          "type": "article"
+        },
+        {
+          "title": "La PNH déploie un premier dispositif de sécurité pour la réouverture de l'Hôpital général",
+          "publisher": "AlterPresse",
+          "url": "https://www.alterpresse.org/Haiti-La-Pnh-deploie-un-premier-dispositif-de-securite-pour-la-reouverture-de-l-Hopital-general",
+          "date": "2026-12-02",
+          "type": "article"
+        },
+        {
+          "title": "Réouverture partielle de l'HUEH après plus de deux ans de fermeture",
+          "publisher": "Le Nouvelliste",
+          "url": "https://lenouvelliste.com/article/274513/reouverture-partielle-de-lhueh-apres-plus-de-deux-ans-de-fermeture",
+          "date": "2026-12-02",
+          "type": "article"
+        },
+        {
+          "title": "Haiti deploys Salvadoran soldiers in push to retake gang-controlled territory",
+          "publisher": "France 24 (with AFP)",
+          "url": "https://www.france24.com/en/americas/20261203-haiti-deploys-salvadoran-soldiers-in-push-to-retake-gang-controlled-territory",
+          "date": "2026-12-03",
+          "type": "article"
+        },
+        {
+          "title": "Anuncian reapertura del Hospital General de Haití",
+          "publisher": "EFE (via elsalvador.com)",
+          "url": "https://elsalvador.com/noticias/internacional/reapertura-hospital-general-de-haiti/1306084/2026",
+          "date": "2026-11-26",
+          "type": "article"
+        }
+      ],
+      "confidence": "high",
+      "notes": "Conflict: France 24 Observers (30 Nov) says Salvadoran and Haitian forces 'regained control of the General Hospital' on 25 Nov; no second source reports that, journalists were already inside on 23 Nov, and no source names a force based there, so it is not shown as retaken (see ops/review-queue.md). At the reopening the Prime Minister said 'We're beginning to retake control of the city centre' (AFP's English; original not seen). Territory: downtown stays contested. Coordinates approximate, not geocoded."
+    },
+    {
+      "date_precision": "day",
+      "casualties": {
+        "killed": null,
+        "injured": null,
+        "note": "No official toll. 'Several' people hit by stray bullets on 3 Dec per Vant Bèf Info and Le Quotidien 509: no number, no source named, and who fired is not stated."
+      },
+      "movement": null,
+      "id": "2026-12-03-carrefour-road-reopened-fontamara-operation",
+      "date": "2026-12-03",
+      "category": "military",
+      "actor": "PNH, Task Force",
+      "title": "Police say the Lamantin road is reopened; heavy operation in Fontamara and Bizoton",
+      "summary": "The PNH said that on Thursday 3 December its units and the Task Force restored the road link between Lamantin and Port-au-Prince and 'ont éliminé les barricades et les postes de péage', while warning that forces 'continuent de faire face à des groupes armés' there (AlterPresse). From about 2 p.m. Vant Bèf Info reported more than a dozen armoured vehicles, helicopters, heavy fire and blasts 'linked to explosive drones' in Fontamara and Bizoton, with clashes again on 4 December. Le Nouvelliste reported the same day that no public transport was running, schools were shut and gang tolls remained. Vant Bèf Info and Le Quotidien 509 say several people were hit by stray bullets on Thursday afternoon; neither says how many or who fired. Residents told AlterPresse armed groups were stopping them from leaving. No source names Salvadoran soldiers in this action.",
+      "place": "Carrefour (Lamantin, Fontamara, Bizoton)",
+      "lat": 18.534,
+      "lon": -72.409,
+      "location_precision": "commune",
+      "sources": [
+        {
+          "title": "La PNH annonce le rétablissement de la liaison routière entre Lamantin et Port-au-Prince",
+          "publisher": "AlterPresse",
+          "url": "https://www.alterpresse.org/Securite-La-PNH-annonce-le-retablissement-de-la-liaison-routiere-entre-Lamantin-et-Port-au-Prince",
+          "date": "2026-12-03",
+          "type": "article"
+        },
+        {
+          "title": "Fortes tensions à Fontamara et Bizoton : une importante opération policière en cours",
+          "publisher": "Vant Bèf Info",
+          "url": "https://vantbefinfo.com/haiti-fortes-tensions-a-fontamara-et-bizoton-une-importante-operation-policiere-en-cours/",
+          "date": "2026-12-03",
+          "type": "article"
+        },
+        {
+          "title": "Carrefour : circulation fortement perturbée après une situation de tension",
+          "publisher": "Le Nouvelliste",
+          "url": "https://lenouvelliste.com/article/274535/carrefour-circulation-fortement-perturbee-apres-une-situation-de-tension",
+          "date": "2026-12-03",
+          "type": "article"
+        },
+        {
+          "title": "Des familles contraintes de vivre enfermées à Carrefour sous la menace des gangs",
+          "publisher": "AlterPresse",
+          "url": "https://www.alterpresse.org/Haiti-Des-familles-contraintes-de-vivre-enfermees-a-Carrefour-sous-la-menace-des-gangs",
+          "date": "2026-12-04",
+          "type": "article"
+        },
+        {
+          "title": "Kafou anba gwo tansyon akòz operasyon lapolis",
+          "publisher": "Le Quotidien 509",
+          "url": "https://lequotidien509.com/kafou-anba-gwo-tansyon-akoz-operasyon-lapolis-pri-pwodwi-yo-monte-preske-1-5-milyon-moun-oblije-kite-kay-yo/",
+          "date": "2026-12-04",
+          "type": "article"
+        }
+      ],
+      "confidence": "medium",
+      "notes": "The road claim is the PNH's and Le Nouvelliste's same-day report contradicts it; not a holding claim. The stray-bullet injuries are unattributed and are recorded as reported, without a count. Carrefour stays contested. The pin reuses the Carrefour coordinates. AlterPresse also says MSF suspended its Carrefour emergency centre over the weekend of 28 to 29 Nov; no MSF statement was found."
+    },
+    {
+      "date_precision": "approx",
+      "casualties": {
+        "killed": null,
+        "injured": null,
+        "note": "More than 120 presumed gang members killed, 20 Oct to 30 Nov, per Espérance (AlterPresse's headline says 'plus de 100'). A running tally, not entered as a count for this date."
+      },
+      "movement": null,
+      "id": "2026-12-03-rnddh-tally-and-call-to-hold-ground",
+      "date": "2026-12-03",
+      "category": "humanitarian",
+      "actor": "RNDDH",
+      "title": "RNDDH: more than 120 gang members killed since 20 October; hold the ground retaken",
+      "summary": "Pierre Espérance, director of the rights group RNDDH, said on AlterRadio that more than 120 presumed gang members were killed in operations in the Port-au-Prince area between 20 October and 30 November, crediting the PNH, the army, the Task Force, the Salvadoran soldiers and the GSF (AlterPresse). He said: 'Durant ces offensives contre les gangs, aucune perte de civils innocents n'a été déplorée', which is his claim and has not been verified, and called for better planning and for forces to stay in the areas recovered so that gangs cannot return and take reprisals. A police union coordinator warned the situation could worsen after the Salvadorans leave.",
+      "place": "Port-au-Prince (radio interview)",
+      "lat": null,
+      "lon": null,
+      "location_precision": "offmap",
+      "sources": [
+        {
+          "title": "Plus de 100 présumés bandits tués à Port-au-Prince depuis le 20 octobre, selon le RNDDH",
+          "publisher": "AlterPresse",
+          "url": "https://www.alterpresse.org/Haiti-Securite-Plus-de-100-presumes-bandits-tues-a-Port-au-Prince-depuis-le-20-octobre-selon-le-Rnddh",
+          "date": "2026-12-04",
+          "type": "article"
+        },
+        {
+          "title": "Le RNDDH salue les avancées des opérations antigangs et réclame la consolidation des territoires reconquis",
+          "publisher": "RHINEWS",
+          "url": "https://www.rhinews.com/politique/haiti-le-rnddh-salue-les-avancees-des-operations-antigangs-et-reclame-la-consolidation-des-territoires-reconquis/",
+          "date": "2026-12-03",
+          "type": "article"
+        },
+        {
+          "title": "Pierre Espérance applaudit les opérations anti-gangs, appelle à la consolidation des territoires récupérés",
+          "publisher": "Rezo Nòdwès",
+          "url": "https://rezonodwes.com/2026/12/pierre-esperance-applaudit-les-operations-anti-gangs-appelle-a-la-consolidation-des-territoires-recuperes/",
+          "date": "2026-12-04",
+          "type": "article"
+        },
+        {
+          "title": "Haiti: 'Bukele has given security forces the impetus to launch operations'",
+          "publisher": "France 24 Observers",
+          "url": "https://www.france24.com/en/americas/20261130-haiti-bukele-has-given-security-forces-the-impetus-to-launch-operations",
+          "date": "2026-11-30",
+          "type": "article"
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Said on 3 or 4 Dec; no written RNDDH report was found. His words may have been spoken in Creole and printed in French, so no message card. In France 24 (30 Nov) RNDDH's Rosy Auguste Ducena said 'Bukele has given the security forces on the ground the impetus to launch operations'. In the same France 24 piece a man described as spokesperson for 400 Mawozo's leader called the campaign 'merely a cosmetic operation' and urged the Salvadorans 'to go home'; that is a gang's claim, seen in English only. No source in this period alleges a specific abuse by Salvadoran, Haitian or GSF forces or by Vectus Global."
+    },
+    {
+      "date_precision": "day",
+      "casualties": null,
+      "movement": null,
+      "id": "2026-12-04-gsf-route-5-reopened",
+      "date": "2026-12-04",
+      "category": "military",
+      "actor": "GSF",
+      "title": "GSF says about 22 km of National Route 5 reopened north of Gros-Morne",
+      "summary": "The GSF said on 4 December that it had reopened about 22 km of National Route 5 between Carnifice and Bassin-Bleu and removed six gang toll points, according to Le Nouvelliste. Residents quoted by AlterPresse spoke of both hope and mistrust: one said 'Des espaces ont été récupérés aux gangs', with fear of reprisals.",
+      "place": "National Route 5, Carnifice to Bassin-Bleu (Artibonite / Nord-Ouest)",
+      "lat": 19.671,
+      "lon": -72.678,
+      "location_precision": "commune",
+      "sources": [
+        {
+          "title": "Artibonite : la FRG annonce la réouverture de près de 22 km de la route nationale numéro 5",
+          "publisher": "Le Nouvelliste",
+          "url": "https://lenouvelliste.com/article/274577/artibonite-la-frg-annonce-la-reouverture-de-pres-de-22-km-de-la-route-nationale-numero-5",
+          "date": "2026-12-04",
+          "type": "article"
+        },
+        {
+          "title": "Opérations de la FRG à Gros-Morne : entre méfiance et espoir",
+          "publisher": "AlterPresse",
+          "url": "https://www.alterpresse.org/Haiti-Operations-de-la-Frg-a-Gros-Morne-entre-mefiance-et-espoir",
+          "date": "2026-12-04",
+          "type": "article"
+        }
+      ],
+      "confidence": "medium",
+      "notes": "A GSF claim, dated to its announcement; when the road was cleared is not stated. The same statement reports five suspected gang members killed at Carnifice, undated and possibly the 15 Nov operation already in the data, so no toll is entered. The pin reuses the Carnifice coordinates. Not a holding claim."
+    }
+  ],
+  "updates": [
+    {
+      "id": "2026-11-19-martissant-ti-lapli-operation",
+      "set": {
+        "casualties": {
+          "killed": 34,
+          "injured": null,
+          "note": "34 'bandits' killed, according to the PNH on social media (reported by EFE/Primicias and Caribbean National Weekly). A police claim, not independently verified; Primicias says the toll could rise. No security-force casualties disclosed. Update: on 23 Nov the PNH put the toll of the Martissant operations at 'anviwon 54 bandi' (34 on 19 Nov and about 20 on 20 Nov, the latter recorded under the Village de Dieu event). AP and Africanews say police reported more than 70 killed 'since last week'. The count here stays at the 34 claimed for this day."
+        },
+        "notes": "PNH post in Creole: 'Operasyon PNH ak Task Force nan Matisan.' El Salvador is left out of 'actor' because the PNH says Salvadorans did not take part directly, so no Salvadoran operations zone is drawn. Gangs named by DR1: Grand Ravine, Ti Bwa and 5 Segonn (all Viv Ansanm). Radio Maximum's source says the toll is partial. Pin reuses the existing Martissant coordinates. Added 4 Dec: the PNH's 23 Nov note says the operations aim to reopen the southern road and are continuing; it does not say whether Salvadoran soldiers took part (elsalvador.com). A further PNH and Task Force push into Martissant 19 and 23 on 22 Nov gave no toll (Vant Bèf Info)."
+      },
+      "add_sources": [
+        {
+          "title": "PNH: unos 54 pandilleros muertos en operaciones en Martissant",
+          "publisher": "elsalvador.com",
+          "url": "https://www.elsalvador.com/?p=1305472",
+          "date": "2026-11-23",
+          "type": "article"
+        },
+        {
+          "title": "Environ 54 individus armés tués lors des opérations de la PNH et de la Task Force à Martissant",
+          "publisher": "Vant Bèf Info",
+          "url": "https://vantbefinfo.com/haiti-securite-environ-54-individus-armes-tues-lors-des-operations-de-la-pnh-et-de-la-task-force-a-martissant/",
+          "date": "2026-11-23",
+          "type": "article"
+        },
+        {
+          "title": "Haiti gang suppression force says it has killed multiple gang members",
+          "publisher": "Africanews",
+          "url": "https://www.africanews.com/2026/11/24/haiti-gang-suppression-force-says-it-has-killed-multiple-gang-members/",
+          "date": "2026-11-24",
+          "type": "article"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-20-three-salvadoran-soldiers-killed",
+      "set": {
+        "notes": "The camp is not named, so the pin is the Port-au-Prince placeholder. Bloomberg is cited from its headline only (paywalled). Correction (24 Nov): AP reported that the corporals died freeing a grenade from a drone. Bukele's own post tells that story as an earlier act of bravery 'durante unas pruebas en El Salvador' and says they died in an accidental explosion in Haiti; this entry follows the post and the Armed Forces. Added 4 Dec: the dead are Lt. Cristian Daniel Palacios Santos, Cpl. Emerson Alexander Zepeda Zelada and Cpl. Wilber Manuel Serrano Medina (AP, elsalvador.com). AP has since corrected its story: the corporals did not die dislodging a grenade from a drone; that was an earlier incident in El Salvador (AP via Al Jazeera, 24 Nov). El Faro reports that the Armed Forces announced two dead and two wounded at 12:07 on 20 Nov and a third death, in a Dominican hospital, at 20:02, and have not said where the camp was or why explosives were being handled. Palacios Santos was buried on 22 Nov at Olocuilta and Zepeda Zelada on 23 Nov at Atiquizaya, with the defence minister present (elsalvador.com); no report of Serrano Medina's burial was found."
+      },
+      "add_sources": [
+        {
+          "title": "Bukele shares details on deaths of Salvadoran troops in Haiti intervention",
+          "publisher": "Associated Press (via Al Jazeera)",
+          "url": "https://www.aljazeera.com/news/2026/11/24/bukele-shares-details-on-deaths-of-salvadoran-troops-in-haiti-intervention",
+          "date": "2026-11-24",
+          "type": "article"
+        },
+        {
+          "title": "Tres militares salvadoreños murieron en Haití durante opaca operación al margen de la ONU",
+          "publisher": "El Faro",
+          "url": "https://beta.elfaro.net/el-salvador/tres-militares-salvadorenos-murieron-en-haiti-durante-una-opaca-operacion-militar-al-margen-de-la-onu",
+          "date": "2026-11-23",
+          "type": "article"
+        },
+        {
+          "title": "Sepultan en Atiquizaya a cabo salvadoreño muerto en Haití",
+          "publisher": "elsalvador.com",
+          "url": "https://www.elsalvador.com/noticias/nacional/sepultan-cabo-salvadoreno-haiti/1305471/2026/",
+          "date": "2026-11-23",
+          "type": "article"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-23-residents-return-lower-town",
+      "set": {
+        "notes": "Her words in French: 'C'est très bien ce qu'ils font parce que sans eux, on ne pourrait pas revenir.' The neighbourhood is not named, so this is not counted as a return under security presence for any mapped area. Dated to the report's publication. Territory: the lower town is contested (downtown/centre-ville entry). Added 4 Dec: sources disagree on who freed the area around the Salomon market. A returned resident told France 24 Observers 'Thanks to Bukele, we can come back here… If he leaves, we won't be able to stay'; RNDDH's Rosy Auguste Ducena told the same outlet 'it was not the Salvadorans who liberated the market', which other security forces had already cleared, and that the Salvadorans taking the nearby stadium made residents feel safe enough to return. Both are in France 24's English."
+      },
+      "add_sources": [
+        {
+          "title": "Haiti: 'Bukele has given security forces the impetus to launch operations'",
+          "publisher": "France 24 Observers",
+          "url": "https://www.france24.com/en/americas/20261130-haiti-bukele-has-given-security-forces-the-impetus-to-launch-operations",
+          "date": "2026-11-30",
+          "type": "article"
+        }
+      ]
+    }
+  ],
+  "territory": [
+    {
+      "name": "Carrefour",
+      "gang": "Ti Bwa / gang of Christ-Roi 'Krisla' Chéry, Viv Ansanm",
+      "status": "contested",
+      "lat": 18.534,
+      "lon": -72.409,
+      "radius_km": 4,
+      "as_of": "2026-12-02",
+      "source_url": "https://www.yahoo.com/news/articles/salvadoran-troops-haiti-secure-strategic-201725114.html",
+      "notes": "Salvadoran troops were landed at the Amiral Killick coast guard base at Bizoton on 2 Dec (PNH; Reuters, AP, AFP) and police operated in Fontamara, Bizoton and towards Lamantin on 3 and 4 Dec. The base was the state's last enclave here and was reinforced, not recaptured; Bukele's claim that a power plant was secured is not independently confirmed; the PNH itself says its forces still face armed groups on the road. Contested, not liberated."
+    },
+    {
+      "name": "National Penitentiary",
+      "gang": "Out of state hands since the mass escape of 2 March 2024 (gang not named in sources read)",
+      "status": "contested",
+      "lat": 18.5445,
+      "lon": -72.3405,
+      "radius_km": 0.2,
+      "as_of": "2026-12-02",
+      "source_url": "https://www.infobae.com/america/agencias/2026/12/03/las-fuerzas-armadas-de-haiti-recuperan-el-control-de-principal-carcel-de-puerto-principe/",
+      "notes": "The Haitian army says it took the prison back on 2 Dec and is setting up a forward post; Vant Bèf Info says soldiers remain on site. Held at contested until a report independent of the army describes it held (see ops/review-queue.md). Coordinates approximate."
+    }
+  ],
+  "control_areas": [],
+  "messages": [
+    {
+      "id": "2026-11-24-fils-aime-right-to-be-protected",
+      "date": "2026-11-24",
+      "speaker": "Alix Didier Fils-Aimé",
+      "role": "Prime Minister of Haiti",
+      "side": "haiti-government",
+      "platform": "x",
+      "media": "text",
+      "lang": "fr",
+      "text": "L'accord entre Haïti et le Salvador doit être considéré dans le contexte de l'urgence sécuritaire nationale. Le respect des droits humains et la transparence doivent accompagner toute opération, mais ils ne doivent pas devenir un prétexte pour ignorer le droit des Haïtiens à être protégés et à retrouver leur liberté. La population haïtienne a aussi droit à une vie sans peur, sans terreur et sans domination des gangs.",
+      "translation": "The agreement between Haiti and El Salvador must be seen in the context of the national security emergency. Respect for human rights and transparency must accompany every operation, but they must not become a pretext for ignoring Haitians' right to be protected and to regain their freedom. The Haitian people also have the right to a life without fear, without terror and without the rule of the gangs.",
+      "translation_by": "map editors",
+      "url": "https://x.com/citoyendidier/status/2125307647700189202",
+      "event_id": "2026-11-24-fils-aime-amnesty-exchange",
+      "sources": [
+        {
+          "title": "Post by @citoyendidier",
+          "publisher": "X (@citoyendidier)",
+          "url": "https://x.com/citoyendidier/status/2125307647700189202",
+          "date": "2026-11-24",
+          "type": "x"
+        },
+        {
+          "title": "Human Rights Groups Finger-Wag at Haiti for Anti-Gang Deal with El Salvador",
+          "publisher": "Breitbart",
+          "url": "https://www.breitbart.com/latin-america/2026/11/25/human-rights-groups-finger-wag-at-haiti-for-anti-gang-deal-with-el-salvador/",
+          "date": "2026-11-25",
+          "type": "article"
+        }
+      ],
+      "confidence": "high",
+      "notes": "Read through the api.fxtwitter.com mirror of the post, not on x.com (19:16 UTC), and embedded in the Breitbart page. The closing sentences of a longer post, complete as quoted."
+    },
+    {
+      "id": "2026-11-24-amnesty-publish-the-agreement",
+      "date": "2026-11-24",
+      "speaker": "Amnesty International (Americas)",
+      "role": "Human rights organisation",
+      "side": "civil-society",
+      "platform": "x",
+      "media": "text",
+      "lang": "fr",
+      "text": "Monsieur le Premier ministre, Nous nous réjouissons de constater que vous répondez publiquement à nos appels en faveur de la protection de la population haïtienne, en particulier des enfants. Nous vous exhortons à rendre public l'accord de coopération bilatéral conclu avec le Salvador. … La sécurité et les droits humains ne sont pas opposés, mais complémentaires et indissociables. … La transparence des opérations de sécurité, y compris l'utilisation de drones, la participation de la société civile, l'accès à la justice et la fin de l'impunité sont des conditions indispensables pour garantir une sécurité durable.",
+      "translation": "Prime Minister, we are glad to see you answer publicly our calls for the protection of the Haitian people, children in particular. We urge you to make public the bilateral cooperation agreement concluded with El Salvador. … Security and human rights are not opposed; they are complementary and inseparable. … Transparency of security operations, including the use of drones, the participation of civil society, access to justice and an end to impunity are indispensable conditions for lasting security.",
+      "translation_by": "map editors",
+      "url": "https://x.com/AmnistiaOnline/status/2125379872516116525",
+      "event_id": "2026-11-24-fils-aime-amnesty-exchange",
+      "sources": [
+        {
+          "title": "Post by @AmnistiaOnline",
+          "publisher": "X (@AmnistiaOnline)",
+          "url": "https://x.com/AmnistiaOnline/status/2125379872516116525",
+          "date": "2026-11-25",
+          "type": "x"
+        },
+        {
+          "title": "Human Rights Groups Finger-Wag at Haiti for Anti-Gang Deal with El Salvador",
+          "publisher": "Breitbart",
+          "url": "https://www.breitbart.com/latin-america/2026/11/25/human-rights-groups-finger-wag-at-haiti-for-anti-gang-deal-with-el-salvador/",
+          "date": "2026-11-25",
+          "type": "article"
+        }
+      ],
+      "confidence": "high",
+      "notes": "Read through the api.fxtwitter.com mirror of the post, not on x.com. Posted 00:03 UTC on 25 Nov, the evening of 24 Nov in the Americas, as a reply quoting the Prime Minister's post. Excerpt; cuts marked."
+    },
+    {
+      "id": "2026-11-29-bukele-bann-kapon-ultimatum",
+      "date": "2026-11-29",
+      "speaker": "Nayib Bukele",
+      "role": "President of El Salvador",
+      "side": "el-salvador",
+      "platform": "x",
+      "media": "video",
+      "lang": "ht",
+      "text": "Sanble gang yo ann Ayiti se jis yon bann kapon ki sèlman goumen ak sivil inosan, timoun ak granmoun aje. Yo pa vle goumen ak vrè gèrye.\n\nYo jis ap kache, ap tann nou ale.\n\nMen yon pwopozisyon: lage zam nou, kite gang yo, kouri, remèt nou teknisyen nou yo vivan, epi n ap ale.\n\nSinon, sa ki vini apre a p ap bèl.",
+      "translation": "It seems the gangs in Haiti are just a bunch of cowards who only fight innocent civilians, children and the elderly. They don't want to fight real warriors.\n\nThey are just hiding, waiting for us to leave.\n\nHere is a proposal: lay down your weapons, leave the gangs, run, hand over our technicians alive, and we will leave.\n\nOtherwise, what comes next won't be pretty.",
+      "translation_by": "Al Jazeera and Breitbart, joined by the map editors",
+      "url": "https://x.com/nayibbukele/status/2127053446708691197",
+      "event_id": "2026-11-29-bukele-ultimatum-to-gangs",
+      "sources": [
+        {
+          "title": "Post by @nayibbukele",
+          "publisher": "X (@nayibbukele)",
+          "url": "https://x.com/nayibbukele/status/2127053446708691197",
+          "date": "2026-11-29",
+          "type": "x"
+        },
+        {
+          "title": "Bukele threatens Haitian gang members if they do not surrender",
+          "publisher": "Al Jazeera",
+          "url": "https://aljazeera.com/news/2026/11/29/bukele-threatens-haitian-gang-members-if-they-do-not-surrender",
+          "date": "2026-11-29",
+          "type": "article"
+        },
+        {
+          "title": "Bukele Urges Haiti Gangs to Disarm, Hand Over Missing Salvadoran Personnel",
+          "publisher": "Latin Times",
+          "url": "https://www.latintimes.com/bukele-haiti-gangs-disarm-missing-salvadoran-personnel-602021",
+          "date": "2026-11-30",
+          "type": "article"
+        }
+      ],
+      "confidence": "high",
+      "notes": "Read through the api.fxtwitter.com mirror of the post, not on x.com (14:53 UTC). The complete post. Press embeds cut off before the last line ('Sinon…'), which was read only on the mirror; it matches EFE's Spanish ('de lo contrario, lo que viene después no será bonito'). 'Here is a proposal' is the map editors' rendering. The video was not viewed."
+    },
+    {
+      "id": "2026-11-30-bukele-96-relieved",
+      "date": "2026-11-30",
+      "speaker": "Nayib Bukele",
+      "role": "President of El Salvador",
+      "side": "el-salvador",
+      "platform": "x",
+      "media": "video",
+      "lang": "es",
+      "text": "Como lo prometimos:\n\nSe les explicó a todos nuestros militares desplegados en Haití que la misión era voluntaria. … De los 2,500 militares desplegados en Haití, 96 decidieron regresar y todos ellos ya están en El Salvador.\n\nAsimismo, preguntamos quiénes querían ser desplegados en Haití. Se presentaron 5,119 voluntarios de todas las ramas de nuestra Fuerza Armada. … Los 96 relevos ya están en Haití junto a sus compañeros.\n\nDios los bendiga y los proteja a todos.",
+      "translation": "As we promised:\n\nIt was explained to all our soldiers deployed in Haiti that the mission was voluntary. … Of the 2,500 soldiers deployed in Haiti, 96 decided to return and all of them are already in El Salvador.\n\nWe also asked who wanted to be deployed to Haiti. 5,119 volunteers from all branches of our Armed Forces came forward. … The 96 replacements are already in Haiti with their comrades.\n\nGod bless and protect them all.",
+      "translation_by": "map editors",
+      "url": "https://x.com/nayibbukele/status/2127509378894844008",
+      "event_id": "2026-11-30-96-soldiers-relieved",
+      "sources": [
+        {
+          "title": "Post by @nayibbukele",
+          "publisher": "X (@nayibbukele)",
+          "url": "https://x.com/nayibbukele/status/2127509378894844008",
+          "date": "2026-11-30",
+          "type": "x"
+        },
+        {
+          "title": "Gobierno salvadoreño releva a 96 militares de la misión en Haití",
+          "publisher": "Diario El Mundo",
+          "url": "https://diario.elmundo.sv/nacionales/gobierno-salvadoreno-releva-a-96-militares-de-la-mision-en-haiti",
+          "date": "2026-11-30",
+          "type": "article"
+        }
+      ],
+      "confidence": "high",
+      "notes": "Read through the api.fxtwitter.com mirror of the post, not on x.com (21:05 UTC); the same text is embedded by elsalvador.com and Diario El Mundo. Excerpt of a longer post; cuts marked."
+    },
+    {
+      "id": "2026-11-30-fils-aime-blok-maranata",
+      "date": "2026-11-30",
+      "speaker": "Alix Didier Fils-Aimé",
+      "role": "Prime Minister of Haiti",
+      "side": "haiti-government",
+      "platform": "x",
+      "media": "text",
+      "lang": "ht",
+      "text": "Fòs lòd yo lanse yon gwo operasyon maten an. Depi 3zè Nou pran kontwòl Blòk Maranata anndan fyèf Chèf Gang Ti Lapli.\nOperasyon yo pap kanpe\nLapolis, Lame, FRG ak militè Salvadoryen yo ap kontinye trake bandi nan tout rakwen nan peyi a.\n\nGang yo pap gen dòmi nan Je.",
+      "translation": "The forces of order launched a major operation this morning. Since 3 o'clock we have taken control of the Maranata block inside the stronghold of gang chief Ti Lapli. The operations will not stop. The police, the army, the GSF and the Salvadoran soldiers are continuing to track down bandits in every corner of the country. The gangs will get no sleep.",
+      "translation_by": "map editors",
+      "url": "https://x.com/citoyendidier/status/2127376865450926588",
+      "event_id": "2026-11-30-grand-ravine-maranatha-raid",
+      "sources": [
+        {
+          "title": "Post by @citoyendidier",
+          "publisher": "X (@citoyendidier)",
+          "url": "https://x.com/citoyendidier/status/2127376865450926588",
+          "date": "2026-11-30",
+          "type": "x"
+        },
+        {
+          "title": "Haiti Police Seize Cache of Weapons, Kill Bandits in Raid on Gang Stronghold",
+          "publisher": "The Haitian Times",
+          "url": "https://haitiantimes.com/2026/11/30/haiti-police-seize-25-firearms-martissant-grand-ravine-raid/",
+          "date": "2026-11-30",
+          "type": "article"
+        }
+      ],
+      "confidence": "high",
+      "notes": "Read through the api.fxtwitter.com mirror of the post, not on x.com (12:19 UTC). The complete post, as posted."
+    },
+    {
+      "id": "2026-12-02-fils-aime-batay-la-chanje-faz",
+      "date": "2026-12-02",
+      "speaker": "Alix Didier Fils-Aimé",
+      "role": "Prime Minister of Haiti",
+      "side": "haiti-government",
+      "platform": "x",
+      "media": "text",
+      "lang": "ht",
+      "text": "PNH, LAME, TAS FÒS LA AK SOLDA SALVADORYEN YO AP MACHE SOU BANDI YO NAN KAFOU.\nkonsolidasyon espas ke nou rekipere yo se kle batay la.\n…\nMwen pran angajman poum batay bò kote popilasyon an, pou Leta eradike tout gang ki nan peyi a.\nKomanse nan G1, G9 rive sou viv ansanm map di nou batay la chanje faz.\nGang pa dwe alèz\nGang pap gen domi nan Je",
+      "translation": "The PNH, the Army, the Task Force and the Salvadoran soldiers are marching on the bandits in Carrefour. Consolidating the areas we have recovered is the key to the battle. … I commit to fighting alongside the population, so that the State eradicates every gang in the country. From G1 and G9 through to Viv Ansanm, I tell you the battle is changing phase. Gangs must not be at ease. Gangs will get no sleep.",
+      "translation_by": "map editors",
+      "url": "https://x.com/citoyendidier/status/2128194852626092535",
+      "event_id": "2026-12-02-carrefour-sea-landing-killick-base",
+      "sources": [
+        {
+          "title": "Post by @citoyendidier",
+          "publisher": "X (@citoyendidier)",
+          "url": "https://x.com/citoyendidier/status/2128194852626092535",
+          "date": "2026-12-02",
+          "type": "x"
+        },
+        {
+          "title": "Haiti launches new operation in gang-controlled territory",
+          "publisher": "AFP (via Jamaica Observer)",
+          "url": "https://www.jamaicaobserver.com/2026/12/02/haiti-launches-new-operation-gang-controlled-territory/",
+          "date": "2026-12-02",
+          "type": "article"
+        }
+      ],
+      "confidence": "high",
+      "notes": "Read through the api.fxtwitter.com mirror of the post, not on x.com (18:29 UTC). Two lines on police and army recruitment programmes are cut, marked …. AFP renders 'TAS FÒS LA' (the Task Force) as 'foreign mercenaries' and 'batay la chanje faz' as 'The battle has entered a new phase'; those are AFP's renderings."
+    },
+    {
+      "id": "2026-12-03-bukele-nou-fek-komanse",
+      "date": "2026-12-03",
+      "speaker": "Nayib Bukele",
+      "role": "President of El Salvador",
+      "side": "el-salvador",
+      "platform": "x",
+      "media": "video",
+      "lang": "ht",
+      "text": "Yè a, nan yon operasyon konjwen ant Polis Nasyonal Dayiti, Task Force la, Gad Kòt Dayiti ak fòs Salvadò yo, nou te fè yon asò pa lanmè pou pran epi sekirize santral elektrik la ak katye jeneral Gad Kòt la nan zòn Kafou.\n\nLènmi yo te louvri dife sou nou, men nou te netralize tout menas yo.\n\nYo te di pèsonn pa t ka antre nan baz gang yo nan Kafou, men kounye a li klè yo pa ka kenbe tèt ak fòs nou yo.\n\nNou fèk kòmanse…",
+      "translation": "Yesterday, in a joint operation between the Haitian National Police, the Task Force, the Haitian Coast Guard and Salvadoran forces, we carried out an assault by sea to take and secure the power plant and the Coast Guard headquarters in the Carrefour area.\n\nThe enemy opened fire on us, but we neutralized all threats.\n\nThey said no one could enter their gang base in Carrefour, but now it's clear they can't stand up to our forces.\n\nWe're just getting started…",
+      "translation_by": "Associated Press; first sentence by the map editors",
+      "url": "https://x.com/nayibbukele/status/2128474655497371762",
+      "event_id": "2026-12-02-carrefour-sea-landing-killick-base",
+      "sources": [
+        {
+          "title": "Post by @nayibbukele",
+          "publisher": "X (@nayibbukele)",
+          "url": "https://x.com/nayibbukele/status/2128474655497371762",
+          "date": "2026-12-03",
+          "type": "x"
+        },
+        {
+          "title": "Bukele anuncia operativo conjunto en Haití",
+          "publisher": "elsalvador.com",
+          "url": "https://www.elsalvador.com/noticias/internacional/haiti-operativo-pandillas-nayib-bukele/1306919/2026/",
+          "date": "2026-12-03",
+          "type": "article"
+        },
+        {
+          "title": "Forces snatch critical territory back from Haitian gangs as many celebrate",
+          "publisher": "Associated Press (via WSLS)",
+          "url": "https://www.wsls.com/news/world/2026/12/03/forces-snatch-critical-territory-back-from-haitian-gangs-as-many-celebrate/",
+          "date": "2026-12-03",
+          "type": "article"
+        }
+      ],
+      "confidence": "high",
+      "notes": "Read through the api.fxtwitter.com mirror of the post, not on x.com (13:01 UTC); the same text is embedded by elsalvador.com. The complete post. There is no Spanish original: 'Apenas comenzamos' in the press is a translation. The post says 'Task Force la' and does not name Vectus Global. These are his claims; no casualty figures were given."
+    },
+    {
+      "id": "2026-12-03-bukele-what-we-did-yesterday",
+      "date": "2026-12-03",
+      "speaker": "Nayib Bukele",
+      "role": "President of El Salvador",
+      "side": "el-salvador",
+      "platform": "x",
+      "media": "video",
+      "lang": "ht",
+      "text": "Sa a se sa nou te fè yè.",
+      "translation": "This is what we did yesterday.",
+      "translation_by": "map editors",
+      "url": "https://x.com/nayibbukele/status/2128606310879162774",
+      "event_id": "2026-12-02-carrefour-sea-landing-killick-base",
+      "sources": [
+        {
+          "title": "Post by @nayibbukele",
+          "publisher": "X (@nayibbukele)",
+          "url": "https://x.com/nayibbukele/status/2128606310879162774",
+          "date": "2026-12-03",
+          "type": "x"
+        },
+        {
+          "title": "Bukele publica video del operativo en Haití",
+          "publisher": "elsalvador.com",
+          "url": "https://www.elsalvador.com/noticias/nacional/bukele-video-operativo-haiti/1307054/2026/",
+          "date": "2026-12-03",
+          "type": "article"
+        }
+      ],
+      "confidence": "high",
+      "notes": "Read through the api.fxtwitter.com mirror of the post, not on x.com (21:44 UTC), quoting his earlier post. The video was not viewed; the press describes an animated reconstruction of troops and armoured vehicles leaving the Sylvio Cator stadium for the port and landing at Carrefour."
+    }
+  ]
+}
