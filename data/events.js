@@ -17,8 +17,8 @@ window.HAITI_TRACKER = {
     "subtitle": "Gang activity, Salvadoran and coalition operations, and the public response, day by day.",
     "anchor_date": "2026-10-18",
     "anchor_label": "since the Santo ambush",
-    "end": "2026-12-04",
-    "compiled": "2026-12-04",
+    "end": "2026-12-10",
+    "compiled": "2026-12-10",
     "ranges": [
       {
         "id": "campaign",
@@ -3382,6 +3382,194 @@ window.HAITI_TRACKER = {
       ],
       "confidence": "medium",
       "notes": "A GSF claim, dated to its announcement; when the road was cleared is not stated. The same statement reports five suspected gang members killed at Carnifice, undated and possibly the 15 Nov operation already in the data, so no toll is entered. The pin reuses the Carnifice coordinates. Not a holding claim."
+    },
+    {
+      "id": "2026-12-05-carrefour-gangs-bar-residents",
+      "date": "2026-12-05",
+      "date_precision": "approx",
+      "category": "gang",
+      "actor": "Krisla's gang (Ti Bwa), Carrefour",
+      "title": "Carrefour: gangs stop residents fleeing and take over their homes",
+      "summary": "As security forces advanced into Carrefour, gangs led by Christ-Roi 'Krisla' Chéry stopped residents from leaving, used their houses as bases and broke through walls between homes to move unseen, according to residents quoted by The Haitian Times. On 5 December gang members beat a woman in front of her children after stopping her as she tried to leave; on 7 December neighbours trying to flee towards Martissant were driven back with stones. AP residents said gangs beat people trying to leave and charged them more than US$200 to pass. The Haitian League for Human Rights (LHDDH) said eight armed men were killed and three gang-held properties destroyed on 3-4 December, and urged authorities and their partners to 'step up security operations, protect civilians and restore essential services in Carrefour'.",
+      "place": "Carrefour",
+      "lat": 18.534,
+      "lon": -72.409,
+      "location_precision": "commune",
+      "casualties": {
+        "killed": null,
+        "injured": null,
+        "note": "No civilian toll reported. LHDDH: 8 armed men killed on 3-4 Dec (security operations, not the reprisals)."
+      },
+      "movement": null,
+      "sources": [
+        {
+          "title": "Gangs in Carrefour bar residents from fleeing, take over properties as special forces advance",
+          "publisher": "The Haitian Times",
+          "url": "https://haitiantimes.com/2026/12/07/carrefour-residents-face-gang-reprisals-as-security-forces-advance/",
+          "date": "2026-12-07",
+          "type": "article"
+        },
+        {
+          "title": "Haiti intensifies attack on gangs",
+          "publisher": "Associated Press (via Taipei Times)",
+          "url": "https://www.taipeitimes.com/News/world/archives/2026/12/11/2003869285",
+          "date": "2026-12-10",
+          "type": "article"
+        }
+      ],
+      "confidence": "high",
+      "notes": "Dated to the first specific incident (5 Dec); the reports run 5-9 Dec. The Haitian Times says the escalation 'began Dec. 2' while calling it Monday's escalation (Monday was 7 Dec). AP calls Krisla's group the Ti Bois gang. UPI, citing AyiboPost, adds forced recruitment of young men; that report could not be read. Pin is the existing Carrefour point."
+    },
+    {
+      "id": "2026-12-07-martissant-hideout-destroyed",
+      "date": "2026-12-07",
+      "date_precision": "day",
+      "category": "military",
+      "actor": "PNH, Task Force",
+      "title": "Martissant: police and Task Force destroy a gang hideout",
+      "summary": "On the morning of Monday 7 December the PNH and the Task Force carried out an operation against armed gangs in Martissant which, the PNH said on social media, destroyed a residence used as a hideout by gang members. The human toll was not known, according to Le Nouvelliste.",
+      "place": "Martissant, south Port-au-Prince",
+      "lat": 18.529,
+      "lon": -72.36,
+      "location_precision": "neighbourhood",
+      "casualties": {
+        "killed": null,
+        "injured": null,
+        "note": "No toll given ('remains, for now, unknown', Le Nouvelliste)."
+      },
+      "movement": null,
+      "sources": [
+        {
+          "title": "PNH and Task Force Conduct Operation Against Gangs in Martissant",
+          "publisher": "Le Nouvelliste",
+          "url": "https://lenouvelliste.com/en/article/274677/pnh-and-task-force-conduct-operation-against-gangs-in-martissant",
+          "date": "2026-12-07",
+          "type": "article"
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Only the first two paragraphs were readable (paywall). The PNH post itself was not found. Pin reuses the existing Martissant coordinates."
+    },
+    {
+      "id": "2026-12-09-carrefour-exodus",
+      "date": "2026-12-09",
+      "date_precision": "day",
+      "category": "humanitarian",
+      "actor": "Civilians",
+      "title": "Hundreds flee Carrefour on foot; many shelter on the Champ de Mars",
+      "summary": "Hundreds of people were fleeing Carrefour on Wednesday 9 December, some walking for several days to escape heavy shooting and drone attacks, and many were settling in the Champ de Mars park downtown, AP reported. Residents said gangs beat people and charged them money to leave; one said 'No hospitals or ambulances are operating' and families cannot leave their houses to bury relatives. Pierre Espérance of the RNDDH asked why, a week after the Salvadoran troops landed, forces had not retaken the area: 'The population is left on their own.' Human Rights Watch's Nathalye Cotrino said 'People should not have to risk their lives to reach safety' and warned of forced gang recruitment. Le Nouvelliste reported people arriving on foot at Laboule 12 (per elsalvador.com).",
+      "place": "Carrefour to the Champ de Mars, Port-au-Prince",
+      "lat": 18.534,
+      "lon": -72.409,
+      "location_precision": "commune",
+      "casualties": {
+        "killed": null,
+        "injured": null,
+        "note": "No figures. 'Hundreds' fleeing (AP); no count from IOM or the authorities was found."
+      },
+      "movement": {
+        "from_place": "Carrefour",
+        "from": [
+          18.534,
+          -72.409
+        ],
+        "to_place": "Champ de Mars, downtown Port-au-Prince",
+        "to": [
+          18.5435,
+          -72.338
+        ]
+      },
+      "sources": [
+        {
+          "title": "Haiti intensifies attack on gangs",
+          "publisher": "Associated Press (via Taipei Times)",
+          "url": "https://www.taipeitimes.com/News/world/archives/2026/12/11/2003869285",
+          "date": "2026-12-10",
+          "type": "article"
+        },
+        {
+          "title": "Bukele acusa a pandillas de usar a civiles como escudos en Haití",
+          "publisher": "elsalvador.com",
+          "url": "https://www.elsalvador.com/noticias/internacional/bukele-pandillas-escudos-humanos-haiti/1307973/2026",
+          "date": "2026-12-10",
+          "type": "article"
+        }
+      ],
+      "confidence": "high",
+      "notes": "The AP original ('Hundreds flee critical crossroads in Haiti as forces intensify attack on gangs') could not be opened; the Taipei Times carries the AP text. The movement line shows the direction of flight, not a counted flow. Champ de Mars coordinates approximate. Territory: Carrefour stays contested; no source says forces hold it."
+    },
+    {
+      "id": "2026-12-09-rubio-praises-salvadoran-troops",
+      "date": "2026-12-09",
+      "date_precision": "day",
+      "category": "politics",
+      "actor": "United States",
+      "title": "Rubio: 'the only way to save Haiti is to go after these gangs'",
+      "summary": "US Secretary of State Marco Rubio told a press conference on Wednesday 9 December that 'the only way to save Haiti is to go after these gangs', that El Salvador had become 'aggressively' involved with additional troops alongside the international mission, and that coordination had 'improved dramatically'. He said forces had recovered a symbolic stadium and a key hospital, and warned that if forces drive the gangs out and then leave, the gangs return and kill those who cooperated. He said three or four Salvadoran soldiers had been 'kidnapped or captured, possibly even killed; we still don't know'. On 7 December the US ambassador to the OAS, Leandro Rizzuto, told NTN24 that Bukele had done 'a great job'.",
+      "place": "Press conference (venue not reported)",
+      "lat": null,
+      "lon": null,
+      "location_precision": "offmap",
+      "casualties": null,
+      "movement": null,
+      "sources": [
+        {
+          "title": "Secretario Marco Rubio destacó la intervención de El Salvador en Haití y pidió sostener la ofensiva contra las pandillas",
+          "publisher": "Infobae",
+          "url": "https://infobae.com/el-salvador/2026/12/09/secretario-marco-rubio-destaco-la-intervencion-de-el-salvador-en-haiti-y-pidio-sostener-la-ofensiva-contra-las-pandillas",
+          "date": "2026-12-09",
+          "type": "article"
+        },
+        {
+          "title": "Marco Rubio destaca despliegue de tropas salvadoreñas en Haití",
+          "publisher": "elsalvador.com",
+          "url": "https://www.elsalvador.com/noticias/internacional/marco-rubio-tropas-salvadorenas-haiti/1307880/2026/",
+          "date": "2026-12-09",
+          "type": "article"
+        }
+      ],
+      "confidence": "high",
+      "notes": "Rubio's words are English translations of the Spanish renderings in both sources; his English original was not found, so no message card. The venue is not named in either source. Rizzuto's interview was broadcast 7 Dec (elsalvador.com)."
+    },
+    {
+      "id": "2026-12-10-bukele-human-shields",
+      "date": "2026-12-10",
+      "date_precision": "day",
+      "category": "politics",
+      "actor": "El Salvador",
+      "title": "Bukele: Carrefour gangs use civilians as shields; 'new techniques' coming",
+      "summary": "In a post in Haitian Creole on Thursday 10 December, Bukele accused the gangs in Carrefour of deliberately using civilians as human shields, said the media and people on the ground confirmed it, and announced that his forces would introduce 'several new techniques' to act 'with greater precision'. He attached video of aerial surveillance and strikes and closed with 'you can run, but you cannot hide', according to UPI, elsalvador.com and EFE. He did not say what the techniques are. No independent investigation of the claim was reported.",
+      "place": "San Salvador, El Salvador",
+      "lat": null,
+      "lon": null,
+      "location_precision": "offmap",
+      "casualties": null,
+      "movement": null,
+      "sources": [
+        {
+          "title": "Bukele announces new tactics against gangs in Haiti",
+          "publisher": "UPI",
+          "url": "https://www.upi.com/Top_News/World-News/2026/12/10/latam-haiti-bukele-gang-tactics/1331796927058/",
+          "date": "2026-12-10",
+          "type": "article"
+        },
+        {
+          "title": "Bukele acusa a pandillas de usar a civiles como escudos en Haití",
+          "publisher": "elsalvador.com",
+          "url": "https://www.elsalvador.com/noticias/internacional/bukele-pandillas-escudos-humanos-haiti/1307973/2026",
+          "date": "2026-12-10",
+          "type": "article"
+        },
+        {
+          "title": "Bukele Says Haiti Gangs Use Human Shields",
+          "publisher": "The Rio Times",
+          "url": "https://www.riotimesonline.com/bukele-says-haiti-gangs-use-human-shields",
+          "date": "2026-12-10",
+          "type": "article"
+        }
+      ],
+      "confidence": "high",
+      "notes": "The post link UPI gives (x.com/nayibbukele/status/2131000871798624733) returns 'not found' on the X mirror, so the Creole original was not read and no message card was made; see ops/review-queue.md. The Rio Times says its article was produced by an automated newsroom; it is cited only for the closing phrase, which elsalvador.com also quotes ('Puedes correr, pero no puedes esconderte')."
     }
   ],
   "messages": [

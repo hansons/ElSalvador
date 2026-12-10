@@ -22,3 +22,5 @@ Items the daily sweep could not settle on its own. Each is a dated bullet; strik
 - 2026-12-04: Stray bullets in Fontamara and Bizoton (3 Dec). Two outlets say several people were hit; no number and no word on who fired. Recorded as reported. Watch for a count or an attribution.
 - 2026-12-04: Coordinates from memory, to check: Amiral Killick base (18.533, -72.386) and the port (18.554, -72.349), Sarthe (18.6, -72.305), General Hospital (18.5405, -72.3395), National Penitentiary.
 - 2026-12-04: The daily cloud routine has not committed since 24 Nov (ten days missed). Someone should check whether it is still scheduled.
+- 2026-12-10: Bukele's 10 Dec "human shields" post: UPI links x.com/nayibbukele/status/2131000871798624733, which the X mirror reports as not found (deleted, or a wrong ID). Find the post to add his Creole words as a message card.
+- 2026-12-10: Carrefour, a week after the 2 Dec landing: the RNDDH says forces have not retaken the area and residents are fleeing; the Amiral Killick base is held by the Task Force (Haitian Times). Carrefour stays contested; watch for posts or forces staying beyond the base and the power plant.
